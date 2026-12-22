@@ -1,0 +1,17 @@
+***Release Date: Dec. 15, 2026***
+Version 2.0.0
+
+New Features
+1. Added support for converting HTML strings and local HTML files to PDF, with options for page size, margins, headers, and footers.
+2. Added support for custom resource loading and automatic PDF bookmark generation from HTML headings (H1–H6).
+3. Added support for filling HTML templates with JSON data and returning the rendered HTML as a string or file for PDF conversion.
+4. Added support for converting EML and Outlook MSG messages to PDF, with options to list attachments in the PDF and export them separately.
+5. Added Layout APIs for creating PDF documents with paragraphs, links, images, lists, tables, and containers.
+6. Added styling options for fonts, background colors, borders, rounded corners, margins, padding, and text alignment.
+7. Added support for importing HTML as editable Layout elements. Insert or append HTML fragments and combine them with native paragraphs, images, and tables in a single PDF.
+8. Added a shared font provider for loading fonts from files, in-memory data, or directories for use in HTML conversion and document layout.
+9. Added support for saving generated PDFs to files or returning them as in-memory data.
+10. Added support for opening generated PDFs directly as CPDFDocument objects in ComPDFKit without first saving them to disk or parsing them again.
+
+Contact us
+Email: support@compdf.com
