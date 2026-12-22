@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+
+	<title>CPDFGBorderRadius Class Reference</title>
+
+	<link rel="stylesheet" href="../css/style.css">
+	<meta name="viewport" content="initial-scale=1, maximum-scale=1.4">
+	<meta name="generator" content="appledoc 2.2.1 (build 1334)">
+</head>
+<body class="appledoc">
+	<header>
+		<div class="container" class="hide-in-xcode">
+			
+			<h1 id="library-title">
+				<a href="../index.html">ComPDF Generation for iOS </a>
+			</h1>
+
+			<p id="developer-home">
+				<a href="../index.html">PDF Technologies, Inc.</a>
+			</p>
+			
+		</div>
+	</header>
+
+	<aside>
+		<div class="container">
+			<nav>
+				<ul id="header-buttons" role="toolbar">
+					<li><a href="../index.html">Index</a></li>
+<li><a href="../hierarchy.html">Hierarchy</a></li>
+
+					<li id="on-this-page" role="navigation">
+						<label>
+							On This Page
+
+							<div class="chevron">
+								<div class="chevy chevron-left"></div>
+								<div class="chevy chevron-right"></div>
+							</div>
+
+							<select id="jump-to">
+	<option value="top">Jump To&#133;</option>
+	
+	<option value="overview">Overview</option>
+	
+
+	
+	
+	<option value="tasks">Tasks</option>
+	
+	
+
+	
+	
+
+	
+	<optgroup label="Class Methods">
+		
+		<option value="//api/name/new">+ new</option>
+		
+	</optgroup>
+	
+
+	
+	<optgroup label="Instance Methods">
+		
+		<option value="//api/name/getHorizontalRadius">- getHorizontalRadius</option>
+		
+		<option value="//api/name/getVerticalRadius">- getVerticalRadius</option>
+		
+		<option value="//api/name/init">- init</option>
+		
+		<option value="//api/name/initWithHorizontal:vertical:">- initWithHorizontal:vertical:</option>
+		
+		<option value="//api/name/initWithHorizontalPointRadius:verticalPointRadius:">- initWithHorizontalPointRadius:verticalPointRadius:</option>
+		
+		<option value="//api/name/initWithHorizontalPoints:verticalPoints:">- initWithHorizontalPoints:verticalPoints:</option>
+		
+		<option value="//api/name/initWithHorizontalRadius:verticalRadius:">- initWithHorizontalRadius:verticalRadius:</option>
+		
+		<option value="//api/name/initWithPointRadius:">- initWithPointRadius:</option>
+		
+		<option value="//api/name/initWithPoints:">- initWithPoints:</option>
+		
+		<option value="//api/name/initWithRadius:">- initWithRadius:</option>
+		
+		<option value="//api/name/initWithUnitRadius:">- initWithUnitRadius:</option>
+		
+	</optgroup>
+	
+	
+</select>
+						</label>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</aside>
+
+	<article>
+		<div id="overview_contents" class="container">
+			<div id="content">
+				<main role="main">
+					<h1 class="title">CPDFGBorderRadius Class Reference</h1>
+
+					
+					<div class="section section-specification"><table cellspacing="0"><tbody>
+						<tr>
+	<th>Inherits from</th>
+	<td>NSObject</td>
+</tr><tr>
+	<th>Declared in</th>
+	<td>CPDFGLayoutValues.h</td>
+</tr>
+						</tbody></table></div>
+					
+
+                    
+					
+					<div class="section section-overview">
+						<a title="Overview" name="overview"></a>
+						<h2 class="subtitle subtitle-overview">Overview</h2>
+						<p>Horizontal and vertical corner radii; each axis can use points or percent.</p>
+					</div>
+					
+					
+
+					
+					
+					<div class="section section-tasks">
+						<a title="Tasks" name="tasks"></a>
+						
+
+						
+						
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/init" title="init"></a>
+	<h3 class="method-title"><code><a href="#//api/name/init">&ndash;&nbsp;init</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)init</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/new" title="new"></a>
+	<h3 class="method-title"><code><a href="#//api/name/new">+&nbsp;new</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>+ (instancetype)new</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithPointRadius:" title="initWithPointRadius:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithPointRadius:">&ndash;&nbsp;initWithPointRadius:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates equal radii in points, or returns nil for a negative or nonfinite radius.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithPointRadius:(float)<em>radius</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates equal radii in points, or returns nil for a negative or nonfinite radius.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutValues.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithUnitRadius:" title="initWithUnitRadius:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithUnitRadius:">&ndash;&nbsp;initWithUnitRadius:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates equal radii from one unit value, or returns nil on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithUnitRadius:(CPDFGUnitValue *)<em>radius</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates equal radii from one unit value, or returns nil on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutValues.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithHorizontalPointRadius:verticalPointRadius:" title="initWithHorizontalPointRadius:verticalPointRadius:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithHorizontalPointRadius:verticalPointRadius:">&ndash;&nbsp;initWithHorizontalPointRadius:verticalPointRadius:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates elliptical radii, or returns nil on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithHorizontalPointRadius:(float)<em>horizontal</em> verticalPointRadius:(float)<em>vertical</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>horizontal</code></th>
+						<td><p>Horizontal radius in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>vertical</code></th>
+						<td><p>Vertical radius in points.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates elliptical radii, or returns nil on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutValues.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithHorizontalRadius:verticalRadius:" title="initWithHorizontalRadius:verticalRadius:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithHorizontalRadius:verticalRadius:">&ndash;&nbsp;initWithHorizontalRadius:verticalRadius:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates elliptical radii with independently specified units, or returns nil on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithHorizontalRadius:(CPDFGUnitValue *)<em>horizontal</em> verticalRadius:(CPDFGUnitValue *)<em>vertical</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>horizontal</code></th>
+						<td><p>Horizontal radius in points or percent.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>vertical</code></th>
+						<td><p>Vertical radius in points or percent.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates elliptical radii with independently specified units, or returns nil on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutValues.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getHorizontalRadius" title="getHorizontalRadius"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getHorizontalRadius">&ndash;&nbsp;getHorizontalRadius</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the horizontal radius with its unit.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (CPDFGUnitValue *)getHorizontalRadius</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the horizontal radius with its unit.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutValues.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getVerticalRadius" title="getVerticalRadius"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getVerticalRadius">&ndash;&nbsp;getVerticalRadius</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the vertical radius with its unit.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (CPDFGUnitValue *)getVerticalRadius</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the vertical radius with its unit.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutValues.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithPoints:" title="initWithPoints:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithPoints:">&ndash;&nbsp;initWithPoints:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithPoints:(float)<em>radius</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithRadius:" title="initWithRadius:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithRadius:">&ndash;&nbsp;initWithRadius:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithRadius:(CPDFGUnitValue *)<em>radius</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithHorizontalPoints:verticalPoints:" title="initWithHorizontalPoints:verticalPoints:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithHorizontalPoints:verticalPoints:">&ndash;&nbsp;initWithHorizontalPoints:verticalPoints:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithHorizontalPoints:(float)<em>horizontal</em> verticalPoints:(float)<em>vertical</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithHorizontal:vertical:" title="initWithHorizontal:vertical:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithHorizontal:vertical:">&ndash;&nbsp;initWithHorizontal:vertical:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithHorizontal:(CPDFGUnitValue *)<em>horizontal</em> vertical:(CPDFGUnitValue *)<em>vertical</em></code></div>
+
+		    
+		</div>
+	</div>
+</div>
+						</div>
+						
+					</div>
+					
+					
+
+                    
+                    
+          
+				</main>
+
+				<footer>
+					<div class="footer-copyright">
+						
+						<p class="copyright">Copyright &copy; 2026 PDF Technologies, Inc. All rights reserved. Updated: 2026-12-15</p>
+						
+						
+						<p class="generator">Generated by <a href="http://appledoc.gentlebytes.com">appledoc 2.2.1 (build 1334)</a>.</p>
+						
+					</div>
+				</footer>
+			</div>
+		</div>
+	</article>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>

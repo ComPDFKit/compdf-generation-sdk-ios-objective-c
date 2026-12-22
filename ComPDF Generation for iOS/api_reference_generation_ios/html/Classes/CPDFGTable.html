@@ -1,0 +1,2266 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+
+	<title>CPDFGTable Class Reference</title>
+
+	<link rel="stylesheet" href="../css/style.css">
+	<meta name="viewport" content="initial-scale=1, maximum-scale=1.4">
+	<meta name="generator" content="appledoc 2.2.1 (build 1334)">
+</head>
+<body class="appledoc">
+	<header>
+		<div class="container" class="hide-in-xcode">
+			
+			<h1 id="library-title">
+				<a href="../index.html">ComPDF Generation for iOS </a>
+			</h1>
+
+			<p id="developer-home">
+				<a href="../index.html">PDF Technologies, Inc.</a>
+			</p>
+			
+		</div>
+	</header>
+
+	<aside>
+		<div class="container">
+			<nav>
+				<ul id="header-buttons" role="toolbar">
+					<li><a href="../index.html">Index</a></li>
+<li><a href="../hierarchy.html">Hierarchy</a></li>
+
+					<li id="on-this-page" role="navigation">
+						<label>
+							On This Page
+
+							<div class="chevron">
+								<div class="chevy chevron-left"></div>
+								<div class="chevy chevron-right"></div>
+							</div>
+
+							<select id="jump-to">
+	<option value="top">Jump To&#133;</option>
+	
+	<option value="overview">Overview</option>
+	
+
+	
+	
+	<option value="tasks">Tasks</option>
+	
+	
+
+	
+	
+
+	
+
+	
+	<optgroup label="Instance Methods">
+		
+		<option value="//api/name/addCell:">- addCell:</option>
+		
+		<option value="//api/name/addCellWithBlock:">- addCellWithBlock:</option>
+		
+		<option value="//api/name/addCellWithImage:">- addCellWithImage:</option>
+		
+		<option value="//api/name/addCellWithString:">- addCellWithString:</option>
+		
+		<option value="//api/name/addFooterCell:">- addFooterCell:</option>
+		
+		<option value="//api/name/addFooterCellWithBlock:">- addFooterCellWithBlock:</option>
+		
+		<option value="//api/name/addFooterCellWithImage:">- addFooterCellWithImage:</option>
+		
+		<option value="//api/name/addFooterCellWithString:">- addFooterCellWithString:</option>
+		
+		<option value="//api/name/addHeaderCell:">- addHeaderCell:</option>
+		
+		<option value="//api/name/addHeaderCellWithBlock:">- addHeaderCellWithBlock:</option>
+		
+		<option value="//api/name/addHeaderCellWithImage:">- addHeaderCellWithImage:</option>
+		
+		<option value="//api/name/addHeaderCellWithString:">- addHeaderCellWithString:</option>
+		
+		<option value="//api/name/caption">- caption</option>
+		
+		<option value="//api/name/cellAtRow:column:">- cellAtRow:column:</option>
+		
+		<option value="//api/name/columnWidth:">- columnWidth:</option>
+		
+		<option value="//api/name/complete">- complete</option>
+		
+		<option value="//api/name/flush">- flush</option>
+		
+		<option value="//api/name/footer">- footer</option>
+		
+		<option value="//api/name/getCaption">- getCaption</option>
+		
+		<option value="//api/name/getCell:column:">- getCell:column:</option>
+		
+		<option value="//api/name/getColumnWidth:">- getColumnWidth:</option>
+		
+		<option value="//api/name/getFooter">- getFooter</option>
+		
+		<option value="//api/name/getHeader">- getHeader</option>
+		
+		<option value="//api/name/getNumberOfColumns">- getNumberOfColumns</option>
+		
+		<option value="//api/name/getNumberOfRows">- getNumberOfRows</option>
+		
+		<option value="//api/name/header">- header</option>
+		
+		<option value="//api/name/initWithColumns:">- initWithColumns:</option>
+		
+		<option value="//api/name/initWithColumns:largeTable:">- initWithColumns:largeTable:</option>
+		
+		<option value="//api/name/initWithPointWidths:">- initWithPointWidths:</option>
+		
+		<option value="//api/name/initWithPointWidths:largeTable:">- initWithPointWidths:largeTable:</option>
+		
+		<option value="//api/name/initWithUnitWidths:">- initWithUnitWidths:</option>
+		
+		<option value="//api/name/initWithUnitWidths:largeTable:">- initWithUnitWidths:largeTable:</option>
+		
+		<option value="//api/name/isComplete">- isComplete</option>
+		
+		<option value="//api/name/isSkipFirstHeader">- isSkipFirstHeader</option>
+		
+		<option value="//api/name/isSkipLastFooter">- isSkipLastFooter</option>
+		
+		<option value="//api/name/numberOfColumns">- numberOfColumns</option>
+		
+		<option value="//api/name/numberOfRows">- numberOfRows</option>
+		
+		<option value="//api/name/setAutoLayout">- setAutoLayout</option>
+		
+		<option value="//api/name/setBorderCollapse:">- setBorderCollapse:</option>
+		
+		<option value="//api/name/setCaption:">- setCaption:</option>
+		
+		<option value="//api/name/setCaption:side:">- setCaption:side:</option>
+		
+		<option value="//api/name/setFixedLayout">- setFixedLayout</option>
+		
+		<option value="//api/name/setHorizontalBorderSpacing:">- setHorizontalBorderSpacing:</option>
+		
+		<option value="//api/name/setSkipFirstHeader:">- setSkipFirstHeader:</option>
+		
+		<option value="//api/name/setSkipLastFooter:">- setSkipLastFooter:</option>
+		
+		<option value="//api/name/setVerticalBorderSpacing:">- setVerticalBorderSpacing:</option>
+		
+		<option value="//api/name/startNewRow">- startNewRow</option>
+		
+		<option value="//api/name/useAllAvailableWidth">- useAllAvailableWidth</option>
+		
+	</optgroup>
+	
+	
+</select>
+						</label>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</aside>
+
+	<article>
+		<div id="overview_contents" class="container">
+			<div id="content">
+				<main role="main">
+					<h1 class="title">CPDFGTable Class Reference</h1>
+
+					
+					<div class="section section-specification"><table cellspacing="0"><tbody>
+						<tr>
+	<th>Inherits from</th>
+	<td><a href="../Classes/CPDFGBlockElement.html">CPDFGBlockElement</a> : <a href="../Classes/CPDFGAbstractElement.html">CPDFGAbstractElement</a> : <a href="../Classes/CPDFGElementPropertyContainer.html">CPDFGElementPropertyContainer</a> : NSObject</td>
+</tr><tr>
+	<th>Declared in</th>
+	<td>CPDFGLayoutTable.h</td>
+</tr>
+						</tbody></table></div>
+					
+
+                    
+					
+					<div class="section section-overview">
+						<a title="Overview" name="overview"></a>
+						<h2 class="subtitle subtitle-overview">Overview</h2>
+						<p>A block with separate body, <a href="#//api/name/header">header</a> and <a href="#//api/name/footer">footer</a> grids.
+Prepare headers and footers before adding a large table to a document.
+Do not use borrowed section views to bypass the restrictions of an attached table.</p>
+					</div>
+					
+					
+
+					
+					
+					<div class="section section-tasks">
+						<a title="Tasks" name="tasks"></a>
+						
+
+						
+						
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/initWithColumns:" title="initWithColumns:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithColumns:">&ndash;&nbsp;initWithColumns:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates an ordinary table with a positive column count, or returns nil on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithColumns:(NSInteger)<em>columns</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates an ordinary table with a positive column count, or returns nil on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithColumns:largeTable:" title="initWithColumns:largeTable:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithColumns:largeTable:">&ndash;&nbsp;initWithColumns:largeTable:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates a table with a positive column count and optional large-table mode, or returns nil
+on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithColumns:(NSInteger)<em>columns</em> largeTable:(BOOL)<em>large</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates a table with a positive column count and optional large-table mode, or returns nil
+on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithPointWidths:" title="initWithPointWidths:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithPointWidths:">&ndash;&nbsp;initWithPointWidths:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates an ordinary table from a nonempty array of finite widths in points, or returns nil
+on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithPointWidths:(NSArray&lt;NSNumber*&gt; *)<em>widths</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates an ordinary table from a nonempty array of finite widths in points, or returns nil
+on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithPointWidths:largeTable:" title="initWithPointWidths:largeTable:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithPointWidths:largeTable:">&ndash;&nbsp;initWithPointWidths:largeTable:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates a table from finite widths in points with optional large-table mode, or returns nil
+on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithPointWidths:(NSArray&lt;NSNumber*&gt; *)<em>widths</em> largeTable:(BOOL)<em>large</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates a table from finite widths in points with optional large-table mode, or returns nil
+on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithUnitWidths:" title="initWithUnitWidths:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithUnitWidths:">&ndash;&nbsp;initWithUnitWidths:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates an ordinary table from a nonempty array of point or percentage widths, or returns
+nil on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithUnitWidths:(NSArray&lt;CPDFGUnitValue*&gt; *)<em>widths</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates an ordinary table from a nonempty array of point or percentage widths, or returns
+nil on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithUnitWidths:largeTable:" title="initWithUnitWidths:largeTable:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithUnitWidths:largeTable:">&ndash;&nbsp;initWithUnitWidths:largeTable:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates a table from point or percentage widths with optional large-table mode, or returns
+nil on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithUnitWidths:(NSArray&lt;CPDFGUnitValue*&gt; *)<em>widths</em> largeTable:(BOOL)<em>large</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates a table from point or percentage widths with optional large-table mode, or returns
+nil on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addCell:" title="addCell:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addCell:">&ndash;&nbsp;addCell:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adopts a detached cell in the receiving grid.
+A column span wider than the grid is rejected before ownership transfers.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addCell:(CPDFGCell *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adopts a detached cell in the receiving grid.
+A column span wider than the grid is rejected before ownership transfers.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addCellWithString:" title="addCellWithString:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addCellWithString:">&ndash;&nbsp;addCellWithString:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a new text cell to the receiving grid.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addCellWithString:(NSString *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a new text cell to the receiving grid.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addCellWithBlock:" title="addCellWithBlock:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addCellWithBlock:">&ndash;&nbsp;addCellWithBlock:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a new cell containing the detached block, which the table tree owns on success.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addCellWithBlock:(id&lt;CPDFGIBlockElement&gt;)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a new cell containing the detached block, which the table tree owns on success.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addCellWithImage:" title="addCellWithImage:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addCellWithImage:">&ndash;&nbsp;addCellWithImage:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a new cell containing the detached image, which the table tree owns on success.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addCellWithImage:(CPDFGImage *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a new cell containing the detached image, which the table tree owns on success.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addHeaderCell:" title="addHeaderCell:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addHeaderCell:">&ndash;&nbsp;addHeaderCell:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adopts a detached cell in the <a href="#//api/name/header">header</a> grid.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addHeaderCell:(CPDFGCell *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adopts a detached cell in the <a href="#//api/name/header">header</a> grid.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addHeaderCellWithString:" title="addHeaderCellWithString:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addHeaderCellWithString:">&ndash;&nbsp;addHeaderCellWithString:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a new text cell to the <a href="#//api/name/header">header</a> grid.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addHeaderCellWithString:(NSString *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a new text cell to the <a href="#//api/name/header">header</a> grid.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addHeaderCellWithBlock:" title="addHeaderCellWithBlock:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addHeaderCellWithBlock:">&ndash;&nbsp;addHeaderCellWithBlock:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a new <a href="#//api/name/header">header</a> cell and transfers ownership of the detached block on success.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addHeaderCellWithBlock:(id&lt;CPDFGIBlockElement&gt;)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a new <a href="#//api/name/header">header</a> cell and transfers ownership of the detached block on success.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addHeaderCellWithImage:" title="addHeaderCellWithImage:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addHeaderCellWithImage:">&ndash;&nbsp;addHeaderCellWithImage:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a new <a href="#//api/name/header">header</a> cell and transfers ownership of the detached image on success.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addHeaderCellWithImage:(CPDFGImage *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a new <a href="#//api/name/header">header</a> cell and transfers ownership of the detached image on success.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addFooterCell:" title="addFooterCell:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addFooterCell:">&ndash;&nbsp;addFooterCell:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adopts a detached cell in the <a href="#//api/name/footer">footer</a> grid.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addFooterCell:(CPDFGCell *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adopts a detached cell in the <a href="#//api/name/footer">footer</a> grid.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addFooterCellWithString:" title="addFooterCellWithString:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addFooterCellWithString:">&ndash;&nbsp;addFooterCellWithString:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a new text cell to the <a href="#//api/name/footer">footer</a> grid.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addFooterCellWithString:(NSString *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a new text cell to the <a href="#//api/name/footer">footer</a> grid.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addFooterCellWithBlock:" title="addFooterCellWithBlock:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addFooterCellWithBlock:">&ndash;&nbsp;addFooterCellWithBlock:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a new <a href="#//api/name/footer">footer</a> cell and transfers ownership of the detached block on success.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addFooterCellWithBlock:(id&lt;CPDFGIBlockElement&gt;)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a new <a href="#//api/name/footer">footer</a> cell and transfers ownership of the detached block on success.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addFooterCellWithImage:" title="addFooterCellWithImage:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addFooterCellWithImage:">&ndash;&nbsp;addFooterCellWithImage:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a new <a href="#//api/name/footer">footer</a> cell and transfers ownership of the detached image on success.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addFooterCellWithImage:(CPDFGImage *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a new <a href="#//api/name/footer">footer</a> cell and transfers ownership of the detached image on success.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/startNewRow" title="startNewRow"></a>
+	<h3 class="method-title"><code><a href="#//api/name/startNewRow">&ndash;&nbsp;startNewRow</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Starts a row in the receiving grid. Call on a <a href="#//api/name/header">header</a> or <a href="#//api/name/footer">footer</a> view to start a row there.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)startNewRow</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Starts a row in the receiving grid. Call on a <a href="#//api/name/header">header</a> or <a href="#//api/name/footer">footer</a> view to start a row there.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getNumberOfColumns" title="getNumberOfColumns"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getNumberOfColumns">&ndash;&nbsp;getNumberOfColumns</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the receiving grid&rsquo;s column count, or -1 on error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (NSInteger)getNumberOfColumns</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the receiving grid&rsquo;s column count, or -1 on error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getNumberOfRows" title="getNumberOfRows"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getNumberOfRows">&ndash;&nbsp;getNumberOfRows</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the receiving grid&rsquo;s row count, or -1 on error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (NSInteger)getNumberOfRows</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the receiving grid&rsquo;s row count, or -1 on error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getColumnWidth:" title="getColumnWidth:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getColumnWidth:">&ndash;&nbsp;getColumnWidth:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns a copy of the width at a zero-based column.
+An unspecified width returns nil without error; an invalid column sets lastError.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGUnitValue *)getColumnWidth:(NSInteger)<em>column</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns a copy of the width at a zero-based column.
+An unspecified width returns nil without error; an invalid column sets lastError.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getCell:column:" title="getCell:column:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getCell:column:">&ndash;&nbsp;getCell:column:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Borrows the cell covering a zero-based position, or returns nil if none.
+Several positions can refer to the same spanning cell.
+The borrowed view does not keep the table alive.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGCell *)getCell:(NSInteger)<em>row</em> column:(NSInteger)<em>column</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Borrows the cell covering a zero-based position, or returns nil if none.
+Several positions can refer to the same spanning cell.
+The borrowed view does not keep the table alive.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getHeader" title="getHeader"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getHeader">&ndash;&nbsp;getHeader</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Borrows the <a href="#//api/name/header">header</a> grid, or returns nil if absent. The view does not keep the table alive.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGTable *)getHeader</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Borrows the <a href="#//api/name/header">header</a> grid, or returns nil if absent. The view does not keep the table alive.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getFooter" title="getFooter"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getFooter">&ndash;&nbsp;getFooter</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Borrows the <a href="#//api/name/footer">footer</a> grid, or returns nil if absent. The view does not keep the table alive.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGTable *)getFooter</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Borrows the <a href="#//api/name/footer">footer</a> grid, or returns nil if absent. The view does not keep the table alive.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getCaption" title="getCaption"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getCaption">&ndash;&nbsp;getCaption</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Borrows the <a href="#//api/name/caption">caption</a>, or returns nil if absent.
+The view does not keep the table alive and expires if the <a href="#//api/name/caption">caption</a> is replaced.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGDiv *)getCaption</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Borrows the <a href="#//api/name/caption">caption</a>, or returns nil if absent.
+The view does not keep the table alive and expires if the <a href="#//api/name/caption">caption</a> is replaced.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/isSkipFirstHeader" title="isSkipFirstHeader"></a>
+	<h3 class="method-title"><code><a href="#//api/name/isSkipFirstHeader">&ndash;&nbsp;isSkipFirstHeader</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the own skip-first<a href="#//api/name/header">header</a> setting, or NO if unset or on error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)isSkipFirstHeader</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the own skip-first<a href="#//api/name/header">header</a> setting, or NO if unset or on error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/isSkipLastFooter" title="isSkipLastFooter"></a>
+	<h3 class="method-title"><code><a href="#//api/name/isSkipLastFooter">&ndash;&nbsp;isSkipLastFooter</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the own skip-last<a href="#//api/name/footer">footer</a> setting, or NO if unset or on error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)isSkipLastFooter</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the own skip-last<a href="#//api/name/footer">footer</a> setting, or NO if unset or on error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/numberOfColumns" title="numberOfColumns"></a>
+	<h3 class="method-title"><code><a href="#//api/name/numberOfColumns">&ndash;&nbsp;numberOfColumns</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (NSInteger)numberOfColumns</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/numberOfRows" title="numberOfRows"></a>
+	<h3 class="method-title"><code><a href="#//api/name/numberOfRows">&ndash;&nbsp;numberOfRows</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (NSInteger)numberOfRows</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/columnWidth:" title="columnWidth:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/columnWidth:">&ndash;&nbsp;columnWidth:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGUnitValue *)columnWidth:(NSInteger)<em>column</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/cellAtRow:column:" title="cellAtRow:column:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/cellAtRow:column:">&ndash;&nbsp;cellAtRow:column:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGCell *)cellAtRow:(NSInteger)<em>row</em> column:(NSInteger)<em>column</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/header" title="header"></a>
+	<h3 class="method-title"><code><a href="#//api/name/header">&ndash;&nbsp;header</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGTable *)header</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/footer" title="footer"></a>
+	<h3 class="method-title"><code><a href="#//api/name/footer">&ndash;&nbsp;footer</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGTable *)footer</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/caption" title="caption"></a>
+	<h3 class="method-title"><code><a href="#//api/name/caption">&ndash;&nbsp;caption</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGDiv *)caption</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setCaption:" title="setCaption:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setCaption:">&ndash;&nbsp;setCaption:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adopts a detached div as the top <a href="#//api/name/caption">caption</a> of the body table, replacing any previous <a href="#//api/name/caption">caption</a>.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setCaption:(CPDFGDiv *)<em>caption</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adopts a detached div as the top <a href="#//api/name/caption">caption</a> of the body table, replacing any previous <a href="#//api/name/caption">caption</a>.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setCaption:side:" title="setCaption:side:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setCaption:side:">&ndash;&nbsp;setCaption:side:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adopts a detached div as the body table&rsquo;s <a href="#//api/name/caption">caption</a> on the specified side.
+Successful replacement invalidates the old caption&rsquo;s handles.
+Native failures are not guaranteed to roll back a replacement.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setCaption:(CPDFGDiv *)<em>caption</em> side:(CPDFGCaptionSide)<em>side</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adopts a detached div as the body table&rsquo;s <a href="#//api/name/caption">caption</a> on the specified side.
+Successful replacement invalidates the old caption&rsquo;s handles.
+Native failures are not guaranteed to roll back a replacement.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/useAllAvailableWidth" title="useAllAvailableWidth"></a>
+	<h3 class="method-title"><code><a href="#//api/name/useAllAvailableWidth">&ndash;&nbsp;useAllAvailableWidth</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Requests the full available layout width.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)useAllAvailableWidth</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Requests the full available layout width.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFixedLayout" title="setFixedLayout"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFixedLayout">&ndash;&nbsp;setFixedLayout</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Selects fixed column layout.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setFixedLayout</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Selects fixed column layout.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setAutoLayout" title="setAutoLayout"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setAutoLayout">&ndash;&nbsp;setAutoLayout</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Requests automatic column layout.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setAutoLayout</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Requests automatic column layout.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorderCollapse:" title="setBorderCollapse:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorderCollapse:">&ndash;&nbsp;setBorderCollapse:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Selects collapsed or separate borders between cells.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorderCollapse:(CPDFGBorderCollapsePropertyValue)<em>collapse</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Selects collapsed or separate borders between cells.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setHorizontalBorderSpacing:" title="setHorizontalBorderSpacing:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setHorizontalBorderSpacing:">&ndash;&nbsp;setHorizontalBorderSpacing:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets horizontal spacing between separate borders in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setHorizontalBorderSpacing:(float)<em>spacing</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets horizontal spacing between separate borders in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setVerticalBorderSpacing:" title="setVerticalBorderSpacing:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setVerticalBorderSpacing:">&ndash;&nbsp;setVerticalBorderSpacing:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets vertical spacing between separate borders in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setVerticalBorderSpacing:(float)<em>spacing</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets vertical spacing between separate borders in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setSkipFirstHeader:" title="setSkipFirstHeader:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setSkipFirstHeader:">&ndash;&nbsp;setSkipFirstHeader:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Controls whether the first occurrence of the <a href="#//api/name/header">header</a> is omitted.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setSkipFirstHeader:(BOOL)<em>skip</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Controls whether the first occurrence of the <a href="#//api/name/header">header</a> is omitted.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setSkipLastFooter:" title="setSkipLastFooter:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setSkipLastFooter:">&ndash;&nbsp;setSkipLastFooter:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Controls whether the final occurrence of the <a href="#//api/name/footer">footer</a> is omitted.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setSkipLastFooter:(BOOL)<em>skip</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Controls whether the final occurrence of the <a href="#//api/name/footer">footer</a> is omitted.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/isComplete" title="isComplete"></a>
+	<h3 class="method-title"><code><a href="#//api/name/isComplete">&ndash;&nbsp;isComplete</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns YES for an ordinary table; for a large table, reports its native completion state.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)isComplete</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns YES for an ordinary table; for a large table, reports its native completion state.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/flush" title="flush"></a>
+	<h3 class="method-title"><code><a href="#//api/name/flush">&ndash;&nbsp;flush</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Requests a native flush. A large table not attached to a document writes no output.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)flush</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Requests a native flush. A large table not attached to a document writes no output.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/complete" title="complete"></a>
+	<h3 class="method-title"><code><a href="#//api/name/complete">&ndash;&nbsp;complete</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Marks a large table complete.
+While detached, this changes its state without writing output and does not by itself prevent
+further insertion.
+A completed, attached large table rejects further cell insertion through the body table.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)complete</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Marks a large table complete.
+While detached, this changes its state without writing output and does not by itself prevent
+further insertion.
+A completed, attached large table rejects further cell insertion through the body table.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutTable.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div>
+						</div>
+						
+					</div>
+					
+					
+
+                    
+                    
+          
+				</main>
+
+				<footer>
+					<div class="footer-copyright">
+						
+						<p class="copyright">Copyright &copy; 2026 PDF Technologies, Inc. All rights reserved. Updated: 2026-12-15</p>
+						
+						
+						<p class="generator">Generated by <a href="http://appledoc.gentlebytes.com">appledoc 2.2.1 (build 1334)</a>.</p>
+						
+					</div>
+				</footer>
+			</div>
+		</div>
+	</article>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>

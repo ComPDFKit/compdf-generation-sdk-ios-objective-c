@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+
+	<title>CPDFGAbstractElement Class Reference</title>
+
+	<link rel="stylesheet" href="../css/style.css">
+	<meta name="viewport" content="initial-scale=1, maximum-scale=1.4">
+	<meta name="generator" content="appledoc 2.2.1 (build 1334)">
+</head>
+<body class="appledoc">
+	<header>
+		<div class="container" class="hide-in-xcode">
+			
+			<h1 id="library-title">
+				<a href="../index.html">ComPDF Generation for iOS </a>
+			</h1>
+
+			<p id="developer-home">
+				<a href="../index.html">PDF Technologies, Inc.</a>
+			</p>
+			
+		</div>
+	</header>
+
+	<aside>
+		<div class="container">
+			<nav>
+				<ul id="header-buttons" role="toolbar">
+					<li><a href="../index.html">Index</a></li>
+<li><a href="../hierarchy.html">Hierarchy</a></li>
+
+					<li id="on-this-page" role="navigation">
+						<label>
+							On This Page
+
+							<div class="chevron">
+								<div class="chevy chevron-left"></div>
+								<div class="chevy chevron-right"></div>
+							</div>
+
+							<select id="jump-to">
+	<option value="top">Jump To&#133;</option>
+	
+	<option value="overview">Overview</option>
+	
+
+	
+	
+	<option value="tasks">Tasks</option>
+	
+	
+
+	
+	
+
+	
+
+	
+	<optgroup label="Instance Methods">
+		
+		<option value="//api/name/addStyle:">- addStyle:</option>
+		
+		<option value="//api/name/anchorName">- anchorName</option>
+		
+		<option value="//api/name/appendHTML:error:">- appendHTML:error:</option>
+		
+		<option value="//api/name/attribute:">- attribute:</option>
+		
+		<option value="//api/name/childCount">- childCount</option>
+		
+		<option value="//api/name/childElements">- childElements</option>
+		
+		<option value="//api/name/children">- children</option>
+		
+		<option value="//api/name/clearDiagnostics">- clearDiagnostics</option>
+		
+		<option value="//api/name/clone">- clone</option>
+		
+		<option value="//api/name/detachChild:error:">- detachChild:error:</option>
+		
+		<option value="//api/name/diagnostics">- diagnostics</option>
+		
+		<option value="//api/name/elementType">- elementType</option>
+		
+		<option value="//api/name/findBySourceID:">- findBySourceID:</option>
+		
+		<option value="//api/name/hasAttribute:">- hasAttribute:</option>
+		
+		<option value="//api/name/insertChild:atIndex:error:">- insertChild:atIndex:error:</option>
+		
+		<option value="//api/name/insertHTML:atIndex:error:">- insertHTML:atIndex:error:</option>
+		
+		<option value="//api/name/isEmpty">- isEmpty</option>
+		
+		<option value="//api/name/linkTarget">- linkTarget</option>
+		
+		<option value="//api/name/parent">- parent</option>
+		
+		<option value="//api/name/refersToSameNode:">- refersToSameNode:</option>
+		
+		<option value="//api/name/removeAttribute:">- removeAttribute:</option>
+		
+		<option value="//api/name/removeChild:error:">- removeChild:error:</option>
+		
+		<option value="//api/name/revision">- revision</option>
+		
+		<option value="//api/name/setAttribute:value:">- setAttribute:value:</option>
+		
+		<option value="//api/name/setDestination:">- setDestination:</option>
+		
+		<option value="//api/name/sourceID">- sourceID</option>
+		
+		<option value="//api/name/tagName">- tagName</option>
+		
+	</optgroup>
+	
+	
+</select>
+						</label>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</aside>
+
+	<article>
+		<div id="overview_contents" class="container">
+			<div id="content">
+				<main role="main">
+					<h1 class="title">CPDFGAbstractElement Class Reference</h1>
+
+					
+					<div class="section section-specification"><table cellspacing="0"><tbody>
+						<tr>
+	<th>Inherits from</th>
+	<td><a href="../Classes/CPDFGElementPropertyContainer.html">CPDFGElementPropertyContainer</a> : NSObject</td>
+</tr><tr>
+	<th>Conforms to</th>
+	<td><a href="../Protocols/CPDFGIElement.html">CPDFGIElement</a></td>
+</tr><tr>
+	<th>Declared in</th>
+	<td>CPDFGLayout.h</td>
+</tr>
+						</tbody></table></div>
+					
+
+                    
+					
+					<div class="section section-overview">
+						<a title="Overview" name="overview"></a>
+						<h2 class="subtitle subtitle-overview">Overview</h2>
+						<p>The base for stylable layout nodes; it cannot be constructed directly.</p>
+					</div>
+					
+					
+
+					
+					
+					<div class="section section-tasks">
+						<a title="Tasks" name="tasks"></a>
+						
+
+						
+						
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/addStyle:" title="addStyle:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addStyle:">&ndash;&nbsp;addStyle:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Attaches a shared native style without copying it. Document layout reads the latest values;
+standalone computed margins may not refresh until a tree edit.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)addStyle:(CPDFGStyle *)<em>style</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Attaches a shared native style without copying it. Document layout reads the latest values;
+standalone computed margins may not refresh until a tree edit.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/childCount" title="childCount"></a>
+	<h3 class="method-title"><code><a href="#//api/name/childCount">&ndash;&nbsp;childCount</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the number of immediate native <a href="#//api/name/children">children</a>.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (NSUInteger)childCount</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the number of immediate native <a href="#//api/name/children">children</a>.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/children" title="children"></a>
+	<h3 class="method-title"><code><a href="#//api/name/children">&ndash;&nbsp;children</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the immediate children as element objects of their own class (<a href="../Classes/CPDFGParagraph.html">CPDFGParagraph</a>, <a href="../Classes/CPDFGDiv.html">CPDFGDiv</a>, <a href="../Classes/CPDFGText.html">CPDFGText</a>,
+<a href="../Classes/CPDFGLink.html">CPDFGLink</a>, <a href="../Classes/CPDFGImage.html">CPDFGImage</a>, <a href="../Classes/CPDFGList.html">CPDFGList</a>, <a href="../Classes/CPDFGListItem.html">CPDFGListItem</a>, <a href="../Classes/CPDFGTable.html">CPDFGTable</a>, <a href="../Classes/CPDFGCell.html">CPDFGCell</a>, <a href="../Classes/CPDFGLineSeparator.html">CPDFGLineSeparator</a>, <a href="../Classes/CPDFGTab.html">CPDFGTab</a> or
+<a href="../Classes/CPDFGAreaBreak.html">CPDFGAreaBreak</a>), in order. For a table, or a table header/footer view, these are its cells in row order; the
+header, footer and caption are reached through getHeader, getFooter and getCaption. Imported trees and nodes without a
+concrete wrapper use <a href="../Classes/CPDFGImportedElement.html">CPDFGImportedElement</a>. Returns an empty array on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (NSArray&lt;id&lt;CPDFGIElement&gt; &gt; *)children</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the immediate children as element objects of their own class (<a href="../Classes/CPDFGParagraph.html">CPDFGParagraph</a>, <a href="../Classes/CPDFGDiv.html">CPDFGDiv</a>, <a href="../Classes/CPDFGText.html">CPDFGText</a>,
+<a href="../Classes/CPDFGLink.html">CPDFGLink</a>, <a href="../Classes/CPDFGImage.html">CPDFGImage</a>, <a href="../Classes/CPDFGList.html">CPDFGList</a>, <a href="../Classes/CPDFGListItem.html">CPDFGListItem</a>, <a href="../Classes/CPDFGTable.html">CPDFGTable</a>, <a href="../Classes/CPDFGCell.html">CPDFGCell</a>, <a href="../Classes/CPDFGLineSeparator.html">CPDFGLineSeparator</a>, <a href="../Classes/CPDFGTab.html">CPDFGTab</a> or
+<a href="../Classes/CPDFGAreaBreak.html">CPDFGAreaBreak</a>), in order. For a table, or a table header/footer view, these are its cells in row order; the
+header, footer and caption are reached through getHeader, getFooter and getCaption. Imported trees and nodes without a
+concrete wrapper use <a href="../Classes/CPDFGImportedElement.html">CPDFGImportedElement</a>. Returns an empty array on failure.</p>
+
+<p>The returned objects refer to nodes owned by this element&rsquo;s tree; they do not own them. They are already
+added (isAdded is YES), so they cannot be added elsewhere; add a <a href="#//api/name/clone">clone</a> instead. Edits through them change
+this tree. Once the tree is destroyed (its unadded root element is released, or the <a href="../Classes/CPDFGDocument.html">CPDFGDocument</a> it was
+added to is released; closing alone keeps it), they report isValid NO and their operations fail with
+CPDFGErrorInvalidHandle. A child of a large table is a regular table view.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/clone" title="clone"></a>
+	<h3 class="method-title"><code><a href="#//api/name/clone">&ndash;&nbsp;clone</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns a deep copy of the element and all of its content, of the same class. The copy is not added
+anywhere and owns its native content like a newly created element, independently of this element, which
+may itself be detached or added. A copy of a large table is a regular table. Returns nil on failure (see
+lastError), for example for a table header or footer view.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)clone</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns a deep copy of the element and all of its content, of the same class. The copy is not added
+anywhere and owns its native content like a newly created element, independently of this element, which
+may itself be detached or added. A copy of a large table is a regular table. Returns nil on failure (see
+lastError), for example for a table header or footer view.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/appendHTML:error:" title="appendHTML:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/appendHTML:error:">&ndash;&nbsp;appendHTML:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Parses nonblank UTF-8 markup without embedded NUL. Returns borrowed views of the inserted nodes.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable NSArray&lt;CPDFGImportedElement*&gt; *)appendHTML:(NSString *)<em>html</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Parses nonblank UTF-8 markup without embedded NUL. Returns borrowed views of the inserted nodes.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/insertHTML:atIndex:error:" title="insertHTML:atIndex:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/insertHTML:atIndex:error:">&ndash;&nbsp;insertHTML:atIndex:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Like <a href="#//api/name/appendHTML:error:">appendHTML:error:</a>, at a zero-based native child index from 0 through <a href="#//api/name/childCount">childCount</a> inclusive.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable NSArray&lt;CPDFGImportedElement*&gt; *)insertHTML:(NSString *)<em>html</em> atIndex:(NSInteger)<em>index</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Like <a href="#//api/name/appendHTML:error:">appendHTML:error:</a>, at a zero-based native child index from 0 through <a href="#//api/name/childCount">childCount</a> inclusive.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/insertChild:atIndex:error:" title="insertChild:atIndex:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/insertChild:atIndex:error:">&ndash;&nbsp;insertChild:atIndex:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Inserts a detached node. Native indices refer to immediate <a href="#//api/name/children">children</a>, not flattened table cells.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)insertChild:(id&lt;CPDFGIElement&gt;)<em>child</em> atIndex:(NSInteger)<em>index</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Inserts a detached node. Native indices refer to immediate <a href="#//api/name/children">children</a>, not flattened table cells.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/detachChild:error:" title="detachChild:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/detachChild:error:">&ndash;&nbsp;detachChild:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Transfers ownership of a direct child to the returned handle. Use that handle to reinsert it.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGImportedElement *)detachChild:(id&lt;CPDFGIElement&gt;)<em>child</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Transfers ownership of a direct child to the returned handle. Use that handle to reinsert it.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/removeChild:error:" title="removeChild:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/removeChild:error:">&ndash;&nbsp;removeChild:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Destroys the child and invalidates all views of its subtree. A non-child is an error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)removeChild:(id&lt;CPDFGIElement&gt;)<em>child</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Destroys the child and invalidates all views of its subtree. A non-child is an error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/parent" title="parent"></a>
+	<h3 class="method-title"><code><a href="#//api/name/parent">&ndash;&nbsp;parent</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>The following views are borrowed and do not retain their tree.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGImportedElement *)parent</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>The following views are borrowed and do not retain their tree.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/childElements" title="childElements"></a>
+	<h3 class="method-title"><code><a href="#//api/name/childElements">&ndash;&nbsp;childElements</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (NSArray&lt;CPDFGImportedElement*&gt; *)childElements</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/sourceID" title="sourceID"></a>
+	<h3 class="method-title"><code><a href="#//api/name/sourceID">&ndash;&nbsp;sourceID</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>An identifier within this tree, not an HTML id or a persistent PDF identifier.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (uint64_t)sourceID</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>An identifier within this tree, not an HTML id or a persistent PDF identifier.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/revision" title="revision"></a>
+	<h3 class="method-title"><code><a href="#//api/name/revision">&ndash;&nbsp;revision</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (uint64_t)revision</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/findBySourceID:" title="findBySourceID:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/findBySourceID:">&ndash;&nbsp;findBySourceID:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGImportedElement *)findBySourceID:(uint64_t)<em>sourceID</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/refersToSameNode:" title="refersToSameNode:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/refersToSameNode:">&ndash;&nbsp;refersToSameNode:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)refersToSameNode:(id&lt;CPDFGIElement&gt;)<em>other</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/elementType" title="elementType"></a>
+	<h3 class="method-title"><code><a href="#//api/name/elementType">&ndash;&nbsp;elementType</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns Other on failure. Check lastError to distinguish a failed read from a valid Other node.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (CPDFGLayoutElementType)elementType</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns Other on failure. Check lastError to distinguish a failed read from a valid Other node.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/linkTarget" title="linkTarget"></a>
+	<h3 class="method-title"><code><a href="#//api/name/linkTarget">&ndash;&nbsp;linkTarget</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns an empty string if unset, or nil on error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable NSString *)linkTarget</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns an empty string if unset, or nil on error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/anchorName" title="anchorName"></a>
+	<h3 class="method-title"><code><a href="#//api/name/anchorName">&ndash;&nbsp;anchorName</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns an empty string if unset, or nil on error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable NSString *)anchorName</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns an empty string if unset, or nil on error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/diagnostics" title="diagnostics"></a>
+	<h3 class="method-title"><code><a href="#//api/name/diagnostics">&ndash;&nbsp;diagnostics</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Snapshots the current node&rsquo;s property diagnostics. Returns an empty array on error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (NSArray&lt;CPDFGLayoutDiagnostic*&gt; *)diagnostics</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Snapshots the current node&rsquo;s property diagnostics. Returns an empty array on error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/clearDiagnostics" title="clearDiagnostics"></a>
+	<h3 class="method-title"><code><a href="#//api/name/clearDiagnostics">&ndash;&nbsp;clearDiagnostics</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Clears <a href="#//api/name/diagnostics">diagnostics</a> on this node only. Check lastError if the node is not editable.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (void)clearDiagnostics</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Clears <a href="#//api/name/diagnostics">diagnostics</a> on this node only. Check lastError if the node is not editable.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/tagName" title="tagName"></a>
+	<h3 class="method-title"><code><a href="#//api/name/tagName">&ndash;&nbsp;tagName</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Absent tags and attributes return nil without an error. Check lastError for failures.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable NSString *)tagName</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Absent tags and attributes return nil without an error. Check lastError for failures.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/attribute:" title="attribute:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/attribute:">&ndash;&nbsp;attribute:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable NSString *)attribute:(CPDFGHTMLAttribute)<em>attribute</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/hasAttribute:" title="hasAttribute:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/hasAttribute:">&ndash;&nbsp;hasAttribute:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)hasAttribute:(CPDFGHTMLAttribute)<em>attribute</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setAttribute:value:" title="setAttribute:value:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setAttribute:value:">&ndash;&nbsp;setAttribute:value:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setAttribute:(CPDFGHTMLAttribute)<em>attribute</em> value:(NSString *)<em>value</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/removeAttribute:" title="removeAttribute:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/removeAttribute:">&ndash;&nbsp;removeAttribute:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)removeAttribute:(CPDFGHTMLAttribute)<em>attribute</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setDestination:" title="setDestination:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setDestination:">&ndash;&nbsp;setDestination:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Assigns a named PDF destination to this element.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setDestination:(NSString *)<em>destination</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Assigns a named PDF destination to this element.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/isEmpty" title="isEmpty"></a>
+	<h3 class="method-title"><code><a href="#//api/name/isEmpty">&ndash;&nbsp;isEmpty</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns whether the native element reports itself empty.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)isEmpty</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns whether the native element reports itself empty.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div>
+						</div>
+						
+					</div>
+					
+					
+
+                    
+                    
+          
+				</main>
+
+				<footer>
+					<div class="footer-copyright">
+						
+						<p class="copyright">Copyright &copy; 2026 PDF Technologies, Inc. All rights reserved. Updated: 2026-12-15</p>
+						
+						
+						<p class="generator">Generated by <a href="http://appledoc.gentlebytes.com">appledoc 2.2.1 (build 1334)</a>.</p>
+						
+					</div>
+				</footer>
+			</div>
+		</div>
+	</article>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>

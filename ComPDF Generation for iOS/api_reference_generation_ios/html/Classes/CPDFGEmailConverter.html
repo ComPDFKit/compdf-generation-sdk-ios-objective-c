@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+
+	<title>CPDFGEmailConverter Class Reference</title>
+
+	<link rel="stylesheet" href="../css/style.css">
+	<meta name="viewport" content="initial-scale=1, maximum-scale=1.4">
+	<meta name="generator" content="appledoc 2.2.1 (build 1334)">
+</head>
+<body class="appledoc">
+	<header>
+		<div class="container" class="hide-in-xcode">
+			
+			<h1 id="library-title">
+				<a href="../index.html">ComPDF Generation for iOS </a>
+			</h1>
+
+			<p id="developer-home">
+				<a href="../index.html">PDF Technologies, Inc.</a>
+			</p>
+			
+		</div>
+	</header>
+
+	<aside>
+		<div class="container">
+			<nav>
+				<ul id="header-buttons" role="toolbar">
+					<li><a href="../index.html">Index</a></li>
+<li><a href="../hierarchy.html">Hierarchy</a></li>
+
+					<li id="on-this-page" role="navigation">
+						<label>
+							On This Page
+
+							<div class="chevron">
+								<div class="chevy chevron-left"></div>
+								<div class="chevy chevron-right"></div>
+							</div>
+
+							<select id="jump-to">
+	<option value="top">Jump To&#133;</option>
+	
+	<option value="overview">Overview</option>
+	
+
+	
+	
+	<option value="tasks">Tasks</option>
+	
+	
+
+	
+	
+
+	
+	<optgroup label="Class Methods">
+		
+		<option value="//api/name/convertToDocumentFromData:options:completion:">+ convertToDocumentFromData:options:completion:</option>
+		
+		<option value="//api/name/convertToDocumentFromFile:options:completion:">+ convertToDocumentFromFile:options:completion:</option>
+		
+		<option value="//api/name/convertToHTMLFromData:options:completion:">+ convertToHTMLFromData:options:completion:</option>
+		
+		<option value="//api/name/convertToHTMLFromFile:options:completion:">+ convertToHTMLFromFile:options:completion:</option>
+		
+		<option value="//api/name/new">+ new</option>
+		
+		<option value="//api/name/pdfFromData:options:completion:">+ pdfFromData:options:completion:</option>
+		
+		<option value="//api/name/pdfFromFile:options:completion:">+ pdfFromFile:options:completion:</option>
+		
+		<option value="//api/name/writePDFFromData:to:options:completion:">+ writePDFFromData:to:options:completion:</option>
+		
+		<option value="//api/name/writePDFFromFile:to:options:completion:">+ writePDFFromFile:to:options:completion:</option>
+		
+	</optgroup>
+	
+
+	
+	<optgroup label="Instance Methods">
+		
+		<option value="//api/name/init">- init</option>
+		
+	</optgroup>
+	
+	
+</select>
+						</label>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</aside>
+
+	<article>
+		<div id="overview_contents" class="container">
+			<div id="content">
+				<main role="main">
+					<h1 class="title">CPDFGEmailConverter Class Reference</h1>
+
+					
+					<div class="section section-specification"><table cellspacing="0"><tbody>
+						<tr>
+	<th>Inherits from</th>
+	<td>NSObject</td>
+</tr><tr>
+	<th>Declared in</th>
+	<td>CPDFGEmailConverter.h</td>
+</tr>
+						</tbody></table></div>
+					
+
+                    
+					
+					<div class="section section-overview">
+						<a title="Overview" name="overview"></a>
+						<h2 class="subtitle subtitle-overview">Overview</h2>
+						<p>Completion runs on a background concurrent queue. HTML conversions may run concurrently; PDF conversions
+are serialized. Calling an entry point from the cancellation handler fails synchronously with
+CPDFGEmailConverterErrorBusy. Native parsing and PDF output run on internal threads with a large stack,
+so the cancellation handler is called on such a thread.</p>
+					</div>
+					
+					
+
+					
+					
+					<div class="section section-tasks">
+						<a title="Tasks" name="tasks"></a>
+						
+
+						
+						
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/init" title="init"></a>
+	<h3 class="method-title"><code><a href="#//api/name/init">&ndash;&nbsp;init</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)init</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/new" title="new"></a>
+	<h3 class="method-title"><code><a href="#//api/name/new">+&nbsp;new</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>+ (instancetype)new</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/convertToHTMLFromFile:options:completion:" title="convertToHTMLFromFile:options:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/convertToHTMLFromFile:options:completion:">+&nbsp;convertToHTMLFromFile:options:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Parses a local EML/MSG file into HTML, resources, attachments and diagnostics.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)convertToHTMLFromFile:(NSURL *)<em>file</em> options:(nullable CPDFGEmailConverterOptions *)<em>options</em> completion:(void ( ^ ) ( CPDFGEmailConversionResult *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>file</code></th>
+						<td><p>Local file URL.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>options</code></th>
+						<td><p>Optional settings; nil uses the defaults.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>completion</code></th>
+						<td><p>Receives the result or nil and an error.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGEmailConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/convertToHTMLFromData:options:completion:" title="convertToHTMLFromData:options:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/convertToHTMLFromData:options:completion:">+&nbsp;convertToHTMLFromData:options:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Parses EML/MSG bytes into HTML; see convertToHTMLFromFile.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)convertToHTMLFromData:(NSData *)<em>data</em> options:(nullable CPDFGEmailConverterOptions *)<em>options</em> completion:(void ( ^ ) ( CPDFGEmailConversionResult *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGEmailConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/writePDFFromFile:to:options:completion:" title="writePDFFromFile:to:options:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/writePDFFromFile:to:options:completion:">+&nbsp;writePDFFromFile:to:options:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts a local EML/MSG file to a PDF file.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)writePDFFromFile:(NSURL *)<em>file</em> to:(NSURL *)<em>output</em> options:(nullable CPDFGEmailConverterOptions *)<em>options</em> completion:(void ( ^ ) ( NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>file</code></th>
+						<td><p>Local file URL.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>output</code></th>
+						<td><p>Local PDF destination. An existing file is replaced only on success.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>options</code></th>
+						<td><p>Optional settings, including pdfProperties.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>completion</code></th>
+						<td><p>Receives nil on success or an error on failure.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGEmailConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/writePDFFromData:to:options:completion:" title="writePDFFromData:to:options:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/writePDFFromData:to:options:completion:">+&nbsp;writePDFFromData:to:options:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts EML/MSG bytes to a PDF file; see writePDFFromFile.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)writePDFFromData:(NSData *)<em>data</em> to:(NSURL *)<em>output</em> options:(nullable CPDFGEmailConverterOptions *)<em>options</em> completion:(void ( ^ ) ( NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGEmailConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/pdfFromFile:options:completion:" title="pdfFromFile:options:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/pdfFromFile:options:completion:">+&nbsp;pdfFromFile:options:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts a local EML/MSG file to PDF data (up to 64 MiB).</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)pdfFromFile:(NSURL *)<em>file</em> options:(nullable CPDFGEmailConverterOptions *)<em>options</em> completion:(void ( ^ ) ( NSData *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGEmailConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/pdfFromData:options:completion:" title="pdfFromData:options:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/pdfFromData:options:completion:">+&nbsp;pdfFromData:options:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts EML/MSG bytes to PDF data (up to 64 MiB).</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)pdfFromData:(NSData *)<em>data</em> options:(nullable CPDFGEmailConverterOptions *)<em>options</em> completion:(void ( ^ ) ( NSData *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGEmailConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/convertToDocumentFromFile:options:completion:" title="convertToDocumentFromFile:options:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/convertToDocumentFromFile:options:completion:">+&nbsp;convertToDocumentFromFile:options:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts a local EML/MSG file directly into a ComPDFKit document.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)convertToDocumentFromFile:(NSURL *)<em>file</em> options:(nullable CPDFGEmailConverterOptions *)<em>options</em> completion:(void ( ^ ) ( CPDFDocument *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>The PDF Core document is handed over to the returned CPDFDocument; nothing is saved or reparsed.
+The document has no documentURL: save it with -writeToURL:isSaveFontSubset:.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGEmailConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/convertToDocumentFromData:options:completion:" title="convertToDocumentFromData:options:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/convertToDocumentFromData:options:completion:">+&nbsp;convertToDocumentFromData:options:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts EML/MSG bytes directly into a ComPDFKit document; see convertToDocumentFromFile.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)convertToDocumentFromData:(NSData *)<em>data</em> options:(nullable CPDFGEmailConverterOptions *)<em>options</em> completion:(void ( ^ ) ( CPDFDocument *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGEmailConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div>
+						</div>
+						
+					</div>
+					
+					
+
+                    
+                    
+          
+				</main>
+
+				<footer>
+					<div class="footer-copyright">
+						
+						<p class="copyright">Copyright &copy; 2026 PDF Technologies, Inc. All rights reserved. Updated: 2026-12-15</p>
+						
+						
+						<p class="generator">Generated by <a href="http://appledoc.gentlebytes.com">appledoc 2.2.1 (build 1334)</a>.</p>
+						
+					</div>
+				</footer>
+			</div>
+		</div>
+	</article>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+
+	<title>CPDFGDocument Class Reference</title>
+
+	<link rel="stylesheet" href="../css/style.css">
+	<meta name="viewport" content="initial-scale=1, maximum-scale=1.4">
+	<meta name="generator" content="appledoc 2.2.1 (build 1334)">
+</head>
+<body class="appledoc">
+	<header>
+		<div class="container" class="hide-in-xcode">
+			
+			<h1 id="library-title">
+				<a href="../index.html">ComPDF Generation for iOS </a>
+			</h1>
+
+			<p id="developer-home">
+				<a href="../index.html">PDF Technologies, Inc.</a>
+			</p>
+			
+		</div>
+	</header>
+
+	<aside>
+		<div class="container">
+			<nav>
+				<ul id="header-buttons" role="toolbar">
+					<li><a href="../index.html">Index</a></li>
+<li><a href="../hierarchy.html">Hierarchy</a></li>
+
+					<li id="on-this-page" role="navigation">
+						<label>
+							On This Page
+
+							<div class="chevron">
+								<div class="chevy chevron-left"></div>
+								<div class="chevy chevron-right"></div>
+							</div>
+
+							<select id="jump-to">
+	<option value="top">Jump To&#133;</option>
+	
+	<option value="overview">Overview</option>
+	
+
+	
+	
+	<option value="tasks">Tasks</option>
+	
+	
+
+	
+	
+
+	
+	<optgroup label="Class Methods">
+		
+		<option value="//api/name/new">+ new</option>
+		
+	</optgroup>
+	
+
+	
+	<optgroup label="Instance Methods">
+		
+		<option value="//api/name/addAreaBreak:error:">- addAreaBreak:error:</option>
+		
+		<option value="//api/name/addAreaBreakElement:error:">- addAreaBreakElement:error:</option>
+		
+		<option value="//api/name/addBlock:error:">- addBlock:error:</option>
+		
+		<option value="//api/name/addBlockElement:error:">- addBlockElement:error:</option>
+		
+		<option value="//api/name/addImage:error:">- addImage:error:</option>
+		
+		<option value="//api/name/addImageElement:error:">- addImageElement:error:</option>
+		
+		<option value="//api/name/bottomMargin">- bottomMargin</option>
+		
+		<option value="//api/name/close:">- close:</option>
+		
+		<option value="//api/name/closeAndGetDocument:">- closeAndGetDocument:</option>
+		
+		<option value="//api/name/getBottomMargin">- getBottomMargin</option>
+		
+		<option value="//api/name/getEffectiveArea:pageSize:error:">- getEffectiveArea:pageSize:error:</option>
+		
+		<option value="//api/name/getFontProvider">- getFontProvider</option>
+		
+		<option value="//api/name/getLeftMargin">- getLeftMargin</option>
+		
+		<option value="//api/name/getPageEffectiveArea:error:">- getPageEffectiveArea:error:</option>
+		
+		<option value="//api/name/getRightMargin">- getRightMargin</option>
+		
+		<option value="//api/name/getTopMargin">- getTopMargin</option>
+		
+		<option value="//api/name/init">- init</option>
+		
+		<option value="//api/name/initWithPdfDocument:error:">- initWithPdfDocument:error:</option>
+		
+		<option value="//api/name/initWithPdfDocument:pageSize:error:">- initWithPdfDocument:pageSize:error:</option>
+		
+		<option value="//api/name/initWithWriter:error:">- initWithWriter:error:</option>
+		
+		<option value="//api/name/initWithWriter:pageSize:error:">- initWithWriter:pageSize:error:</option>
+		
+		<option value="//api/name/isClosed">- isClosed</option>
+		
+		<option value="//api/name/leftMargin">- leftMargin</option>
+		
+		<option value="//api/name/rightMargin">- rightMargin</option>
+		
+		<option value="//api/name/setBottomMargin:error:">- setBottomMargin:error:</option>
+		
+		<option value="//api/name/setFontFamily:error:">- setFontFamily:error:</option>
+		
+		<option value="//api/name/setFontProvider:error:">- setFontProvider:error:</option>
+		
+		<option value="//api/name/setFontSize:error:">- setFontSize:error:</option>
+		
+		<option value="//api/name/setLeftMargin:error:">- setLeftMargin:error:</option>
+		
+		<option value="//api/name/setMargins:right:bottom:left:error:">- setMargins:right:bottom:left:error:</option>
+		
+		<option value="//api/name/setMarginsTop:right:bottom:left:error:">- setMarginsTop:right:bottom:left:error:</option>
+		
+		<option value="//api/name/setRightMargin:error:">- setRightMargin:error:</option>
+		
+		<option value="//api/name/setTextAlignment:error:">- setTextAlignment:error:</option>
+		
+		<option value="//api/name/setTopMargin:error:">- setTopMargin:error:</option>
+		
+		<option value="//api/name/topMargin">- topMargin</option>
+		
+	</optgroup>
+	
+	
+</select>
+						</label>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</aside>
+
+	<article>
+		<div id="overview_contents" class="container">
+			<div id="content">
+				<main role="main">
+					<h1 class="title">CPDFGDocument Class Reference</h1>
+
+					
+					<div class="section section-specification"><table cellspacing="0"><tbody>
+						<tr>
+	<th>Inherits from</th>
+	<td><a href="../Classes/CPDFGRootElement.html">CPDFGRootElement</a> : <a href="../Classes/CPDFGElementPropertyContainer.html">CPDFGElementPropertyContainer</a> : NSObject</td>
+</tr><tr>
+	<th>Declared in</th>
+	<td>CPDFGDocument.h</td>
+</tr>
+						</tbody></table></div>
+					
+
+                    
+					
+					<div class="section section-overview">
+						<a title="Overview" name="overview"></a>
+						<h2 class="subtitle subtitle-overview">Overview</h2>
+						<p>Confine this document, its added elements and shared styles to one thread.
+Document operations with an error output report failures in CPDFGErrorDomain and throw in Swift.
+The inherited ElementPropertyContainer setters (font, color, alignment, &hellip;) set values inherited
+by content, are serialized with the host engine and report failures through lastError, as on
+elements. They are rejected once the document is closed.
+Native work (adding content, layout, close) runs synchronously on an internal thread with a large stack,
+because deeply nested content would overflow a 512 KiB secondary-thread stack; the calling thread waits.
+When the calling thread already holds the host engine lock (for example inside a ComPDFKit callback), the
+work stays on the calling thread to avoid a deadlock and is then limited by that thread&rsquo;s stack.</p>
+					</div>
+					
+					
+
+					
+					
+					<div class="section section-tasks">
+						<a title="Tasks" name="tasks"></a>
+						
+
+						
+						
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/init" title="init"></a>
+	<h3 class="method-title"><code><a href="#//api/name/init">&ndash;&nbsp;init</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)init</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/new" title="new"></a>
+	<h3 class="method-title"><code><a href="#//api/name/new">+&nbsp;new</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>+ (instancetype)new</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithWriter:error:" title="initWithWriter:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithWriter:error:">&ndash;&nbsp;initWithWriter:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates a document with an exclusive writer and the native A4 page size.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithWriter:(CPDFGPdfWriter *)<em>writer</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates a document with an exclusive writer and the native A4 page size.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithWriter:pageSize:error:" title="initWithWriter:pageSize:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithWriter:pageSize:error:">&ndash;&nbsp;initWithWriter:pageSize:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates a document with the given paper size.
+Returns nil on an unavailable writer or initialization failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithWriter:(CPDFGPdfWriter *)<em>writer</em> pageSize:(CPDFGPageSize *)<em>size</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates a document with the given paper size.
+Returns nil on an unavailable writer or initialization failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithPdfDocument:error:" title="initWithPdfDocument:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithPdfDocument:error:">&ndash;&nbsp;initWithPdfDocument:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>iText Document(PdfDocument): A4 pages on the PDF document&rsquo;s writer.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithPdfDocument:(CPDFGPdfDocument *)<em>pdfDocument</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>iText Document(PdfDocument): A4 pages on the PDF document&rsquo;s writer.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithPdfDocument:pageSize:error:" title="initWithPdfDocument:pageSize:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithPdfDocument:pageSize:error:">&ndash;&nbsp;initWithPdfDocument:pageSize:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>iText Document(PdfDocument, PageSize).</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithPdfDocument:(CPDFGPdfDocument *)<em>pdfDocument</em> pageSize:(CPDFGPageSize *)<em>size</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>iText Document(PdfDocument, PageSize).</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addBlockElement:error:" title="addBlockElement:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addBlockElement:error:">&ndash;&nbsp;addBlockElement:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a native block, transferring ownership to the document if accepted, and returns the
+receiver for chaining, or nil with an error.
+A block already in a tree is rejected. Adding a large table can start streaming and fail
+with a licensing error; streamed elements may subsequently become invalid.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)addBlockElement:(id&lt;CPDFGIBlockElement&gt;)<em>block</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a native block, transferring ownership to the document if accepted, and returns the
+receiver for chaining, or nil with an error.
+A block already in a tree is rejected. Adding a large table can start streaming and fail
+with a licensing error; streamed elements may subsequently become invalid.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addImageElement:error:" title="addImageElement:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addImageElement:error:">&ndash;&nbsp;addImageElement:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a native image directly and returns the receiver, or nil with an error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)addImageElement:(CPDFGImage *)<em>image</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a native image directly and returns the receiver, or nil with an error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addAreaBreakElement:error:" title="addAreaBreakElement:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addAreaBreakElement:error:">&ndash;&nbsp;addAreaBreakElement:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds a native area break directly and returns the receiver, or nil with an error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)addAreaBreakElement:(CPDFGAreaBreak *)<em>areaBreak</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds a native area break directly and returns the receiver, or nil with an error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMargins:right:bottom:left:error:" title="setMargins:right:bottom:left:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMargins:right:bottom:left:error:">&ndash;&nbsp;setMargins:right:bottom:left:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the four page margins in PDF points, in top, right, bottom, left order.
+The defaults are 36 points. A closed document or active streaming may reject changes.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setMargins:(float)<em>top</em> right:(float)<em>right</em> bottom:(float)<em>bottom</em> left:(float)<em>left</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the four page margins in PDF points, in top, right, bottom, left order.
+The defaults are 36 points. A closed document or active streaming may reject changes.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setTopMargin:error:" title="setTopMargin:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setTopMargin:error:">&ndash;&nbsp;setTopMargin:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the top page margin in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setTopMargin:(float)<em>margin</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the top page margin in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setRightMargin:error:" title="setRightMargin:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setRightMargin:error:">&ndash;&nbsp;setRightMargin:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the right page margin in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setRightMargin:(float)<em>margin</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the right page margin in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBottomMargin:error:" title="setBottomMargin:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBottomMargin:error:">&ndash;&nbsp;setBottomMargin:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the bottom page margin in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setBottomMargin:(float)<em>margin</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the bottom page margin in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setLeftMargin:error:" title="setLeftMargin:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setLeftMargin:error:">&ndash;&nbsp;setLeftMargin:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the left page margin in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setLeftMargin:(float)<em>margin</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the left page margin in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getTopMargin" title="getTopMargin"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getTopMargin">&ndash;&nbsp;getTopMargin</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the top margin in PDF points, or NaN if unavailable.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getTopMargin</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the top margin in PDF points, or NaN if unavailable.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getRightMargin" title="getRightMargin"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getRightMargin">&ndash;&nbsp;getRightMargin</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the right margin in PDF points, or NaN if unavailable.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getRightMargin</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the right margin in PDF points, or NaN if unavailable.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getBottomMargin" title="getBottomMargin"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getBottomMargin">&ndash;&nbsp;getBottomMargin</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the bottom margin in PDF points, or NaN if unavailable.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getBottomMargin</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the bottom margin in PDF points, or NaN if unavailable.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getLeftMargin" title="getLeftMargin"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getLeftMargin">&ndash;&nbsp;getLeftMargin</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the left margin in PDF points, or NaN if unavailable.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getLeftMargin</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the left margin in PDF points, or NaN if unavailable.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFontProvider:error:" title="setFontProvider:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFontProvider:error:">&ndash;&nbsp;setFontProvider:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Installs a retained native snapshot.
+Later edits or release of the provider do not affect the document.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setFontProvider:(CPDFGFontProvider *)<em>provider</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Installs a retained native snapshot.
+Later edits or release of the provider do not affect the document.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getFontProvider" title="getFontProvider"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getFontProvider">&ndash;&nbsp;getFontProvider</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the provider most recently installed with <a href="#//api/name/setFontProvider:error:">setFontProvider:error:</a>, or nil. The document
+does not retain it (nil once released) and uses the snapshot taken at installation, not later
+edits of this object.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFGFontProvider *)getFontProvider</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the provider most recently installed with <a href="#//api/name/setFontProvider:error:">setFontProvider:error:</a>, or nil. The document
+does not retain it (nil once released) and uses the snapshot taken at installation, not later
+edits of this object.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getPageEffectiveArea:error:" title="getPageEffectiveArea:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getPageEffectiveArea:error:">&ndash;&nbsp;getPageEffectiveArea:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the area inside the margins for size. Coordinates and dimensions are in PDF points,
+with the origin at the bottom-left of the page. On failure returns CGRectNull and sets error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (CGRect)getPageEffectiveArea:(CPDFGPageSize *)<em>size</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the area inside the margins for size. Coordinates and dimensions are in PDF points,
+with the origin at the bottom-left of the page. On failure returns CGRectNull and sets error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/isClosed" title="isClosed"></a>
+	<h3 class="method-title"><code><a href="#//api/name/isClosed">&ndash;&nbsp;isClosed</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>YES only when explicit close has successfully published the output.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)isClosed</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>YES only when explicit close has successfully published the output.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/close:" title="close:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/close:">&ndash;&nbsp;close:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Lays out the document and publishes its PDF. Calling again after success is a no-op.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)close:(NSError **)<em>error</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>error</code></th>
+						<td><p>Receives a CPDFGErrorDomain error, distinguishing native license, layout,
+and detected output failures. If the output cannot continue, later calls report the same failure.
+Data and file writers fail with CPDFGErrorOutputLimit when the PDF exceeds 64 MiB; this is only known
+once layout has finished.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+			<div class="method-subsection return">
+				<h4 class="method-subtitle parameter-title">Return Value</h4>
+				<p>YES only when output was published. Failure does not publish partial memory data or
+replace an existing destination file. Destroying the document does not implicitly close it.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/closeAndGetDocument:" title="closeAndGetDocument:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/closeAndGetDocument:">&ndash;&nbsp;closeAndGetDocument:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Closes like <a href="#//api/name/close:">close:</a> and returns the ComPDFKit document. The writer must come from writerForDocument;
+any other writer is rejected with CPDFGErrorInvalidArgument before closing.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable CPDFDocument *)closeAndGetDocument:(NSError **)<em>error</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>error</code></th>
+						<td><p>Receives a CPDFGErrorDomain error, as for <a href="#//api/name/close:">close:</a>.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+			<div class="method-subsection return">
+				<h4 class="method-subtitle parameter-title">Return Value</h4>
+				<p>The adopted document (the same object on repeated calls), or nil on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGDocument.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addBlock:error:" title="addBlock:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addBlock:error:">&ndash;&nbsp;addBlock:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)addBlock:(id&lt;CPDFGIBlockElement&gt;)<em>block</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addImage:error:" title="addImage:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addImage:error:">&ndash;&nbsp;addImage:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)addImage:(CPDFGImage *)<em>image</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addAreaBreak:error:" title="addAreaBreak:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addAreaBreak:error:">&ndash;&nbsp;addAreaBreak:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)addAreaBreak:(CPDFGAreaBreak *)<em>areaBreak</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMarginsTop:right:bottom:left:error:" title="setMarginsTop:right:bottom:left:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMarginsTop:right:bottom:left:error:">&ndash;&nbsp;setMarginsTop:right:bottom:left:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setMarginsTop:(float)<em>top</em> right:(float)<em>right</em> bottom:(float)<em>bottom</em> left:(float)<em>left</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/topMargin" title="topMargin"></a>
+	<h3 class="method-title"><code><a href="#//api/name/topMargin">&ndash;&nbsp;topMargin</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)topMargin</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/rightMargin" title="rightMargin"></a>
+	<h3 class="method-title"><code><a href="#//api/name/rightMargin">&ndash;&nbsp;rightMargin</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)rightMargin</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/bottomMargin" title="bottomMargin"></a>
+	<h3 class="method-title"><code><a href="#//api/name/bottomMargin">&ndash;&nbsp;bottomMargin</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)bottomMargin</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/leftMargin" title="leftMargin"></a>
+	<h3 class="method-title"><code><a href="#//api/name/leftMargin">&ndash;&nbsp;leftMargin</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)leftMargin</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFontFamily:error:" title="setFontFamily:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFontFamily:error:">&ndash;&nbsp;setFontFamily:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setFontFamily:(NSString *)<em>family</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFontSize:error:" title="setFontSize:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFontSize:error:">&ndash;&nbsp;setFontSize:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setFontSize:(float)<em>size</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setTextAlignment:error:" title="setTextAlignment:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setTextAlignment:error:">&ndash;&nbsp;setTextAlignment:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setTextAlignment:(CPDFGTextAlignment)<em>alignment</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getEffectiveArea:pageSize:error:" title="getEffectiveArea:pageSize:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getEffectiveArea:pageSize:error:">&ndash;&nbsp;getEffectiveArea:pageSize:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)getEffectiveArea:(CGRect *)<em>area</em> pageSize:(CPDFGPageSize *)<em>size</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+		</div>
+	</div>
+</div>
+						</div>
+						
+					</div>
+					
+					
+
+                    
+                    
+          
+				</main>
+
+				<footer>
+					<div class="footer-copyright">
+						
+						<p class="copyright">Copyright &copy; 2026 PDF Technologies, Inc. All rights reserved. Updated: 2026-12-15</p>
+						
+						
+						<p class="generator">Generated by <a href="http://appledoc.gentlebytes.com">appledoc 2.2.1 (build 1334)</a>.</p>
+						
+					</div>
+				</footer>
+			</div>
+		</div>
+	</article>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>

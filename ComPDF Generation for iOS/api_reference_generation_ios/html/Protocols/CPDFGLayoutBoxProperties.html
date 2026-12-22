@@ -1,0 +1,2247 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+
+	<title>CPDFGLayoutBoxProperties Protocol Reference</title>
+
+	<link rel="stylesheet" href="../css/style.css">
+	<meta name="viewport" content="initial-scale=1, maximum-scale=1.4">
+	<meta name="generator" content="appledoc 2.2.1 (build 1334)">
+</head>
+<body class="appledoc">
+	<header>
+		<div class="container" class="hide-in-xcode">
+			
+			<h1 id="library-title">
+				<a href="../index.html">ComPDF Generation for iOS </a>
+			</h1>
+
+			<p id="developer-home">
+				<a href="../index.html">PDF Technologies, Inc.</a>
+			</p>
+			
+		</div>
+	</header>
+
+	<aside>
+		<div class="container">
+			<nav>
+				<ul id="header-buttons" role="toolbar">
+					<li><a href="../index.html">Index</a></li>
+<li><a href="../hierarchy.html">Hierarchy</a></li>
+
+					<li id="on-this-page" role="navigation">
+						<label>
+							On This Page
+
+							<div class="chevron">
+								<div class="chevy chevron-left"></div>
+								<div class="chevy chevron-right"></div>
+							</div>
+
+							<select id="jump-to">
+	<option value="top">Jump To&#133;</option>
+	
+	<option value="overview">Overview</option>
+	
+
+	
+	
+	<option value="tasks">Tasks</option>
+	
+	
+
+	
+	
+
+	
+
+	
+	<optgroup label="Instance Methods">
+		
+		<option value="//api/name/getMarginBottom">- getMarginBottom</option>
+		
+		<option value="//api/name/getMarginLeft">- getMarginLeft</option>
+		
+		<option value="//api/name/getMarginRight">- getMarginRight</option>
+		
+		<option value="//api/name/getMarginTop">- getMarginTop</option>
+		
+		<option value="//api/name/getPaddingBottom">- getPaddingBottom</option>
+		
+		<option value="//api/name/getPaddingLeft">- getPaddingLeft</option>
+		
+		<option value="//api/name/getPaddingRight">- getPaddingRight</option>
+		
+		<option value="//api/name/getPaddingTop">- getPaddingTop</option>
+		
+		<option value="//api/name/isKeepTogether">- isKeepTogether</option>
+		
+		<option value="//api/name/isKeepWithNext">- isKeepWithNext</option>
+		
+		<option value="//api/name/marginBottom">- marginBottom</option>
+		
+		<option value="//api/name/marginLeft">- marginLeft</option>
+		
+		<option value="//api/name/marginRight">- marginRight</option>
+		
+		<option value="//api/name/marginTop">- marginTop</option>
+		
+		<option value="//api/name/paddingBottom">- paddingBottom</option>
+		
+		<option value="//api/name/paddingLeft">- paddingLeft</option>
+		
+		<option value="//api/name/paddingRight">- paddingRight</option>
+		
+		<option value="//api/name/paddingTop">- paddingTop</option>
+		
+		<option value="//api/name/setHeight:">- setHeight:</option>
+		
+		<option value="//api/name/setHeightValue:">- setHeightValue:</option>
+		
+		<option value="//api/name/setKeepTogether:">- setKeepTogether:</option>
+		
+		<option value="//api/name/setKeepWithNext:">- setKeepWithNext:</option>
+		
+		<option value="//api/name/setMargin:">- setMargin:</option>
+		
+		<option value="//api/name/setMarginBottom:">- setMarginBottom:</option>
+		
+		<option value="//api/name/setMarginLeft:">- setMarginLeft:</option>
+		
+		<option value="//api/name/setMarginRight:">- setMarginRight:</option>
+		
+		<option value="//api/name/setMarginTop:">- setMarginTop:</option>
+		
+		<option value="//api/name/setMargins:right:bottom:left:">- setMargins:right:bottom:left:</option>
+		
+		<option value="//api/name/setMarginsTop:right:bottom:left:">- setMarginsTop:right:bottom:left:</option>
+		
+		<option value="//api/name/setMaxHeight:">- setMaxHeight:</option>
+		
+		<option value="//api/name/setMaxHeightValue:">- setMaxHeightValue:</option>
+		
+		<option value="//api/name/setMaxWidth:">- setMaxWidth:</option>
+		
+		<option value="//api/name/setMaxWidthValue:">- setMaxWidthValue:</option>
+		
+		<option value="//api/name/setMinHeight:">- setMinHeight:</option>
+		
+		<option value="//api/name/setMinHeightValue:">- setMinHeightValue:</option>
+		
+		<option value="//api/name/setMinWidth:">- setMinWidth:</option>
+		
+		<option value="//api/name/setMinWidthValue:">- setMinWidthValue:</option>
+		
+		<option value="//api/name/setPadding:">- setPadding:</option>
+		
+		<option value="//api/name/setPaddingBottom:">- setPaddingBottom:</option>
+		
+		<option value="//api/name/setPaddingLeft:">- setPaddingLeft:</option>
+		
+		<option value="//api/name/setPaddingRight:">- setPaddingRight:</option>
+		
+		<option value="//api/name/setPaddingTop:">- setPaddingTop:</option>
+		
+		<option value="//api/name/setPaddings:right:bottom:left:">- setPaddings:right:bottom:left:</option>
+		
+		<option value="//api/name/setPaddingsTop:right:bottom:left:">- setPaddingsTop:right:bottom:left:</option>
+		
+		<option value="//api/name/setRotationAngle:">- setRotationAngle:</option>
+		
+		<option value="//api/name/setSpacingRatio:">- setSpacingRatio:</option>
+		
+		<option value="//api/name/setVerticalAlignment:">- setVerticalAlignment:</option>
+		
+		<option value="//api/name/setWidth:">- setWidth:</option>
+		
+		<option value="//api/name/setWidthValue:">- setWidthValue:</option>
+		
+	</optgroup>
+	
+	
+</select>
+						</label>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</aside>
+
+	<article>
+		<div id="overview_contents" class="container">
+			<div id="content">
+				<main role="main">
+					<h1 class="title">CPDFGLayoutBoxProperties Protocol Reference</h1>
+
+					
+					<div class="section section-specification"><table cellspacing="0"><tbody>
+						<tr>
+	<th>Conforms to</th>
+	<td>NSObject</td>
+</tr><tr>
+	<th>Declared in</th>
+	<td>CPDFGLayout.h</td>
+</tr>
+						</tbody></table></div>
+					
+
+                    
+					
+					<div class="section section-overview">
+						<a title="Overview" name="overview"></a>
+						<h2 class="subtitle subtitle-overview">Overview</h2>
+						<p>Box operations supported by styles, block elements and images.
+Point lengths are PDF points (1/72 inch); ratio values are unitless.</p>
+					</div>
+					
+					
+
+					
+					
+					<div class="section section-tasks">
+						<a title="Tasks" name="tasks"></a>
+						
+
+						
+						
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/setWidth:" title="setWidth:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setWidth:">&ndash;&nbsp;setWidth:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the width in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setWidth:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the width in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setHeight:" title="setHeight:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setHeight:">&ndash;&nbsp;setHeight:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the height in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setHeight:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the height in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMinWidth:" title="setMinWidth:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMinWidth:">&ndash;&nbsp;setMinWidth:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the minimum width in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMinWidth:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the minimum width in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMaxWidth:" title="setMaxWidth:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMaxWidth:">&ndash;&nbsp;setMaxWidth:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the maximum width in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMaxWidth:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the maximum width in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMinHeight:" title="setMinHeight:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMinHeight:">&ndash;&nbsp;setMinHeight:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the minimum height in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMinHeight:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the minimum height in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMaxHeight:" title="setMaxHeight:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMaxHeight:">&ndash;&nbsp;setMaxHeight:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the maximum height in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMaxHeight:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the maximum height in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMargin:" title="setMargin:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMargin:">&ndash;&nbsp;setMargin:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets all four margins in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMargin:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets all four margins in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setPadding:" title="setPadding:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setPadding:">&ndash;&nbsp;setPadding:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets all four paddings in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setPadding:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets all four paddings in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMarginTop:" title="setMarginTop:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMarginTop:">&ndash;&nbsp;setMarginTop:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the top margin in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMarginTop:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the top margin in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMarginRight:" title="setMarginRight:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMarginRight:">&ndash;&nbsp;setMarginRight:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the right margin in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMarginRight:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the right margin in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMarginBottom:" title="setMarginBottom:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMarginBottom:">&ndash;&nbsp;setMarginBottom:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the bottom margin in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMarginBottom:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the bottom margin in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMarginLeft:" title="setMarginLeft:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMarginLeft:">&ndash;&nbsp;setMarginLeft:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the left margin in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMarginLeft:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the left margin in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setPaddingTop:" title="setPaddingTop:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setPaddingTop:">&ndash;&nbsp;setPaddingTop:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the top padding in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setPaddingTop:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the top padding in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setPaddingRight:" title="setPaddingRight:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setPaddingRight:">&ndash;&nbsp;setPaddingRight:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the right padding in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setPaddingRight:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the right padding in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setPaddingBottom:" title="setPaddingBottom:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setPaddingBottom:">&ndash;&nbsp;setPaddingBottom:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the bottom padding in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setPaddingBottom:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the bottom padding in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setPaddingLeft:" title="setPaddingLeft:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setPaddingLeft:">&ndash;&nbsp;setPaddingLeft:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the left padding in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setPaddingLeft:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the left padding in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setSpacingRatio:" title="setSpacingRatio:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setSpacingRatio:">&ndash;&nbsp;setSpacingRatio:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the ratio used to distribute extra space between words and characters.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setSpacingRatio:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the ratio used to distribute extra space between words and characters.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setRotationAngle:" title="setRotationAngle:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setRotationAngle:">&ndash;&nbsp;setRotationAngle:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the layout rotation angle in radians, counterclockwise (as iText).</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setRotationAngle:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the layout rotation angle in radians, counterclockwise (as iText).</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setWidthValue:" title="setWidthValue:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setWidthValue:">&ndash;&nbsp;setWidthValue:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the width in points or percent, as specified by the unit value.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setWidthValue:(CPDFGUnitValue *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the width in points or percent, as specified by the unit value.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setHeightValue:" title="setHeightValue:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setHeightValue:">&ndash;&nbsp;setHeightValue:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the height in points or percent, as specified by the unit value.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setHeightValue:(CPDFGUnitValue *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the height in points or percent, as specified by the unit value.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMinWidthValue:" title="setMinWidthValue:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMinWidthValue:">&ndash;&nbsp;setMinWidthValue:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the minimum width in points or percent, as specified by the unit value.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMinWidthValue:(CPDFGUnitValue *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the minimum width in points or percent, as specified by the unit value.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMaxWidthValue:" title="setMaxWidthValue:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMaxWidthValue:">&ndash;&nbsp;setMaxWidthValue:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the maximum width in points or percent, as specified by the unit value.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMaxWidthValue:(CPDFGUnitValue *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the maximum width in points or percent, as specified by the unit value.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMinHeightValue:" title="setMinHeightValue:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMinHeightValue:">&ndash;&nbsp;setMinHeightValue:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the minimum height in points or percent, as specified by the unit value.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMinHeightValue:(CPDFGUnitValue *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the minimum height in points or percent, as specified by the unit value.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMaxHeightValue:" title="setMaxHeightValue:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMaxHeightValue:">&ndash;&nbsp;setMaxHeightValue:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the maximum height in points or percent, as specified by the unit value.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMaxHeightValue:(CPDFGUnitValue *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the maximum height in points or percent, as specified by the unit value.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setKeepTogether:" title="setKeepTogether:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setKeepTogether:">&ndash;&nbsp;setKeepTogether:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Requests that the element stay in one layout area when possible.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setKeepTogether:(BOOL)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Requests that the element stay in one layout area when possible.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setKeepWithNext:" title="setKeepWithNext:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setKeepWithNext:">&ndash;&nbsp;setKeepWithNext:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Requests that the element stay with the next element when possible.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setKeepWithNext:(BOOL)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Requests that the element stay with the next element when possible.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setVerticalAlignment:" title="setVerticalAlignment:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setVerticalAlignment:">&ndash;&nbsp;setVerticalAlignment:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets vertical alignment within the layout box.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setVerticalAlignment:(CPDFGVerticalAlignment)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets vertical alignment within the layout box.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMargins:right:bottom:left:" title="setMargins:right:bottom:left:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMargins:right:bottom:left:">&ndash;&nbsp;setMargins:right:bottom:left:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets each margin independently.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMargins:(float)<em>top</em> right:(float)<em>right</em> bottom:(float)<em>bottom</em> left:(float)<em>left</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>top</code></th>
+						<td><p>Top margin in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>right</code></th>
+						<td><p>Right margin in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>bottom</code></th>
+						<td><p>Bottom margin in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>left</code></th>
+						<td><p>Left margin in points.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets each margin independently.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setPaddings:right:bottom:left:" title="setPaddings:right:bottom:left:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setPaddings:right:bottom:left:">&ndash;&nbsp;setPaddings:right:bottom:left:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets each padding independently.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setPaddings:(float)<em>top</em> right:(float)<em>right</em> bottom:(float)<em>bottom</em> left:(float)<em>left</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>top</code></th>
+						<td><p>Top padding in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>right</code></th>
+						<td><p>Right padding in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>bottom</code></th>
+						<td><p>Bottom padding in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>left</code></th>
+						<td><p>Left padding in points.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets each padding independently.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getMarginTop" title="getMarginTop"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getMarginTop">&ndash;&nbsp;getMarginTop</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the effective top margin in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getMarginTop</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the effective top margin in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getMarginRight" title="getMarginRight"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getMarginRight">&ndash;&nbsp;getMarginRight</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the effective right margin in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getMarginRight</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the effective right margin in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getMarginBottom" title="getMarginBottom"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getMarginBottom">&ndash;&nbsp;getMarginBottom</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the effective bottom margin in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getMarginBottom</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the effective bottom margin in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getMarginLeft" title="getMarginLeft"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getMarginLeft">&ndash;&nbsp;getMarginLeft</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the effective left margin in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getMarginLeft</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the effective left margin in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getPaddingTop" title="getPaddingTop"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getPaddingTop">&ndash;&nbsp;getPaddingTop</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the effective top padding in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getPaddingTop</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the effective top padding in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getPaddingRight" title="getPaddingRight"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getPaddingRight">&ndash;&nbsp;getPaddingRight</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the effective right padding in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getPaddingRight</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the effective right padding in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getPaddingBottom" title="getPaddingBottom"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getPaddingBottom">&ndash;&nbsp;getPaddingBottom</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the effective bottom padding in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getPaddingBottom</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the effective bottom padding in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/getPaddingLeft" title="getPaddingLeft"></a>
+	<h3 class="method-title"><code><a href="#//api/name/getPaddingLeft">&ndash;&nbsp;getPaddingLeft</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the effective left padding in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (float)getPaddingLeft</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the effective left padding in points. iText returns a UnitValue; this returns points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/isKeepTogether" title="isKeepTogether"></a>
+	<h3 class="method-title"><code><a href="#//api/name/isKeepTogether">&ndash;&nbsp;isKeepTogether</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the own keep-together setting, or NO if unset or on error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)isKeepTogether</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the own keep-together setting, or NO if unset or on error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/isKeepWithNext" title="isKeepWithNext"></a>
+	<h3 class="method-title"><code><a href="#//api/name/isKeepWithNext">&ndash;&nbsp;isKeepWithNext</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns the own keep-with-next setting, or NO if unset or on error.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)isKeepWithNext</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns the own keep-with-next setting, or NO if unset or on error.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setMarginsTop:right:bottom:left:" title="setMarginsTop:right:bottom:left:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setMarginsTop:right:bottom:left:">&ndash;&nbsp;setMarginsTop:right:bottom:left:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setMarginsTop:(float)<em>top</em> right:(float)<em>right</em> bottom:(float)<em>bottom</em> left:(float)<em>left</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setPaddingsTop:right:bottom:left:" title="setPaddingsTop:right:bottom:left:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setPaddingsTop:right:bottom:left:">&ndash;&nbsp;setPaddingsTop:right:bottom:left:</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setPaddingsTop:(float)<em>top</em> right:(float)<em>right</em> bottom:(float)<em>bottom</em> left:(float)<em>left</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/paddingTop" title="paddingTop"></a>
+	<h3 class="method-title"><code><a href="#//api/name/paddingTop">&ndash;&nbsp;paddingTop</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)paddingTop</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/marginTop" title="marginTop"></a>
+	<h3 class="method-title"><code><a href="#//api/name/marginTop">&ndash;&nbsp;marginTop</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)marginTop</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/paddingRight" title="paddingRight"></a>
+	<h3 class="method-title"><code><a href="#//api/name/paddingRight">&ndash;&nbsp;paddingRight</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)paddingRight</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/marginRight" title="marginRight"></a>
+	<h3 class="method-title"><code><a href="#//api/name/marginRight">&ndash;&nbsp;marginRight</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)marginRight</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/paddingBottom" title="paddingBottom"></a>
+	<h3 class="method-title"><code><a href="#//api/name/paddingBottom">&ndash;&nbsp;paddingBottom</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)paddingBottom</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/marginBottom" title="marginBottom"></a>
+	<h3 class="method-title"><code><a href="#//api/name/marginBottom">&ndash;&nbsp;marginBottom</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)marginBottom</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/paddingLeft" title="paddingLeft"></a>
+	<h3 class="method-title"><code><a href="#//api/name/paddingLeft">&ndash;&nbsp;paddingLeft</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)paddingLeft</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/marginLeft" title="marginLeft"></a>
+	<h3 class="method-title"><code><a href="#//api/name/marginLeft">&ndash;&nbsp;marginLeft</a></code>
+<span class="task-item-suffix">required method</span></h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (float)marginLeft</code></div>
+
+		    
+		</div>
+	</div>
+</div>
+						</div>
+						
+					</div>
+					
+					
+
+                    
+                    
+          
+				</main>
+
+				<footer>
+					<div class="footer-copyright">
+						
+						<p class="copyright">Copyright &copy; 2026 PDF Technologies, Inc. All rights reserved. Updated: 2026-12-15</p>
+						
+						
+						<p class="generator">Generated by <a href="http://appledoc.gentlebytes.com">appledoc 2.2.1 (build 1334)</a>.</p>
+						
+					</div>
+				</footer>
+			</div>
+		</div>
+	</article>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>

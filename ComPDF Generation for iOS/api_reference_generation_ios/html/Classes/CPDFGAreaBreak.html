@@ -1,0 +1,2184 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+
+	<title>CPDFGAreaBreak Class Reference</title>
+
+	<link rel="stylesheet" href="../css/style.css">
+	<meta name="viewport" content="initial-scale=1, maximum-scale=1.4">
+	<meta name="generator" content="appledoc 2.2.1 (build 1334)">
+</head>
+<body class="appledoc">
+	<header>
+		<div class="container" class="hide-in-xcode">
+			
+			<h1 id="library-title">
+				<a href="../index.html">ComPDF Generation for iOS </a>
+			</h1>
+
+			<p id="developer-home">
+				<a href="../index.html">PDF Technologies, Inc.</a>
+			</p>
+			
+		</div>
+	</header>
+
+	<aside>
+		<div class="container">
+			<nav>
+				<ul id="header-buttons" role="toolbar">
+					<li><a href="../index.html">Index</a></li>
+<li><a href="../hierarchy.html">Hierarchy</a></li>
+
+					<li id="on-this-page" role="navigation">
+						<label>
+							On This Page
+
+							<div class="chevron">
+								<div class="chevy chevron-left"></div>
+								<div class="chevy chevron-right"></div>
+							</div>
+
+							<select id="jump-to">
+	<option value="top">Jump To&#133;</option>
+	
+	<option value="overview">Overview</option>
+	
+
+	
+	
+	<option value="tasks">Tasks</option>
+	
+	
+
+	
+	
+
+	
+
+	
+	<optgroup label="Instance Methods">
+		
+		<option value="//api/name/init">- init</option>
+		
+		<option value="//api/name/initWithAreaBreakType:">- initWithAreaBreakType:</option>
+		
+		<option value="//api/name/initWithAreaPageSize:">- initWithAreaPageSize:</option>
+		
+		<option value="//api/name/initWithPageSize:">- initWithPageSize:</option>
+		
+		<option value="//api/name/initWithType:">- initWithType:</option>
+		
+		<option value="//api/name/setBackgroundColor:">- setBackgroundColor:</option>
+		
+		<option value="//api/name/setBackgroundColor:opacity:">- setBackgroundColor:opacity:</option>
+		
+		<option value="//api/name/setBaseDirection:">- setBaseDirection:</option>
+		
+		<option value="//api/name/setBorder:">- setBorder:</option>
+		
+		<option value="//api/name/setBorderBottom:">- setBorderBottom:</option>
+		
+		<option value="//api/name/setBorderBottomLeftRadius:">- setBorderBottomLeftRadius:</option>
+		
+		<option value="//api/name/setBorderBottomRightRadius:">- setBorderBottomRightRadius:</option>
+		
+		<option value="//api/name/setBorderLeft:">- setBorderLeft:</option>
+		
+		<option value="//api/name/setBorderRadius:">- setBorderRadius:</option>
+		
+		<option value="//api/name/setBorderRight:">- setBorderRight:</option>
+		
+		<option value="//api/name/setBorderTop:">- setBorderTop:</option>
+		
+		<option value="//api/name/setBorderTopLeftRadius:">- setBorderTopLeftRadius:</option>
+		
+		<option value="//api/name/setBorderTopRightRadius:">- setBorderTopRightRadius:</option>
+		
+		<option value="//api/name/setCharacterSpacing:">- setCharacterSpacing:</option>
+		
+		<option value="//api/name/setFixedPosition:bottom:unitWidth:">- setFixedPosition:bottom:unitWidth:</option>
+		
+		<option value="//api/name/setFixedPosition:bottom:width:">- setFixedPosition:bottom:width:</option>
+		
+		<option value="//api/name/setFixedPositionLeft:bottom:width:">- setFixedPositionLeft:bottom:width:</option>
+		
+		<option value="//api/name/setFixedPositionOnPage:left:bottom:width:">- setFixedPositionOnPage:left:bottom:width:</option>
+		
+		<option value="//api/name/setFontColor:">- setFontColor:</option>
+		
+		<option value="//api/name/setFontColor:opacity:">- setFontColor:opacity:</option>
+		
+		<option value="//api/name/setFontFamilies:">- setFontFamilies:</option>
+		
+		<option value="//api/name/setFontFamily:">- setFontFamily:</option>
+		
+		<option value="//api/name/setFontSize:">- setFontSize:</option>
+		
+		<option value="//api/name/setHorizontalAlignment:">- setHorizontalAlignment:</option>
+		
+		<option value="//api/name/setLineThrough">- setLineThrough</option>
+		
+		<option value="//api/name/setOpacity:">- setOpacity:</option>
+		
+		<option value="//api/name/setRelativePosition:top:right:bottom:">- setRelativePosition:top:right:bottom:</option>
+		
+		<option value="//api/name/setRelativePositionLeft:top:right:bottom:">- setRelativePositionLeft:top:right:bottom:</option>
+		
+		<option value="//api/name/setStrokeColor:">- setStrokeColor:</option>
+		
+		<option value="//api/name/setStrokeColor:opacity:">- setStrokeColor:opacity:</option>
+		
+		<option value="//api/name/setStrokeWidth:">- setStrokeWidth:</option>
+		
+		<option value="//api/name/setTextAlignment:">- setTextAlignment:</option>
+		
+		<option value="//api/name/setTextRenderingMode:">- setTextRenderingMode:</option>
+		
+		<option value="//api/name/setUnderline">- setUnderline</option>
+		
+		<option value="//api/name/setUnderlineWithThickness:yPosition:">- setUnderlineWithThickness:yPosition:</option>
+		
+		<option value="//api/name/setWordSpacing:">- setWordSpacing:</option>
+		
+		<option value="//api/name/simulateBold">- simulateBold</option>
+		
+		<option value="//api/name/simulateItalic">- simulateItalic</option>
+		
+	</optgroup>
+	
+	
+</select>
+						</label>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</aside>
+
+	<article>
+		<div id="overview_contents" class="container">
+			<div id="content">
+				<main role="main">
+					<h1 class="title">CPDFGAreaBreak Class Reference</h1>
+
+					
+					<div class="section section-specification"><table cellspacing="0"><tbody>
+						<tr>
+	<th>Inherits from</th>
+	<td><a href="../Classes/CPDFGElementPropertyContainer.html">CPDFGElementPropertyContainer</a> : NSObject</td>
+</tr><tr>
+	<th>Conforms to</th>
+	<td><a href="../Protocols/CPDFGIElement.html">CPDFGIElement</a></td>
+</tr><tr>
+	<th>Declared in</th>
+	<td>CPDFGLayoutAdditionalElements.h</td>
+</tr>
+						</tbody></table></div>
+					
+
+                    
+					
+					<div class="section section-overview">
+						<a title="Overview" name="overview"></a>
+						<h2 class="subtitle subtitle-overview">Overview</h2>
+						<p>A layout break, neither a block nor a leaf. Insert it with an area-break overload.
+The native break has no styling, so the inherited styling setters are unavailable; generic
+property access (setProperty:value: and friends) and lastError remain.</p>
+					</div>
+					
+					
+
+					
+					
+					<div class="section section-tasks">
+						<a title="Tasks" name="tasks"></a>
+						
+
+						
+						
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/init" title="init"></a>
+	<h3 class="method-title"><code><a href="#//api/name/init">&ndash;&nbsp;init</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates a default layout break, or returns nil on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)init</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates a default layout break, or returns nil on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutAdditionalElements.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithAreaBreakType:" title="initWithAreaBreakType:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithAreaBreakType:">&ndash;&nbsp;initWithAreaBreakType:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates a break targeting the specified layout area or page, or returns nil on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithAreaBreakType:(CPDFGAreaBreakType)<em>type</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates a break targeting the specified layout area or page, or returns nil on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutAdditionalElements.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithAreaPageSize:" title="initWithAreaPageSize:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithAreaPageSize:">&ndash;&nbsp;initWithAreaPageSize:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Creates a page break whose next page has the specified size, or returns nil on failure.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithAreaPageSize:(CPDFGPageSize *)<em>size</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Creates a page break whose next page has the specified size, or returns nil on failure.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayoutAdditionalElements.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithType:" title="initWithType:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithType:">&ndash;&nbsp;initWithType:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithType:(CPDFGAreaBreakType)<em>type</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/initWithPageSize:" title="initWithPageSize:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/initWithPageSize:">&ndash;&nbsp;initWithPageSize:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)initWithPageSize:(CPDFGPageSize *)<em>size</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFontSize:" title="setFontSize:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFontSize:">&ndash;&nbsp;setFontSize:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the font size in PDF points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setFontSize:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the font size in PDF points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setOpacity:" title="setOpacity:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setOpacity:">&ndash;&nbsp;setOpacity:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets opacity as a fraction from 0 (transparent) to 1 (opaque).</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setOpacity:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets opacity as a fraction from 0 (transparent) to 1 (opaque).</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setCharacterSpacing:" title="setCharacterSpacing:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setCharacterSpacing:">&ndash;&nbsp;setCharacterSpacing:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets additional character spacing in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setCharacterSpacing:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets additional character spacing in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setWordSpacing:" title="setWordSpacing:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setWordSpacing:">&ndash;&nbsp;setWordSpacing:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets additional word spacing in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setWordSpacing:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets additional word spacing in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setStrokeWidth:" title="setStrokeWidth:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setStrokeWidth:">&ndash;&nbsp;setStrokeWidth:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets text stroke width in points.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setStrokeWidth:(float)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets text stroke width in points.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFontColor:" title="setFontColor:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFontColor:">&ndash;&nbsp;setFontColor:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the text fill color.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setFontColor:(CPDFGColor *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the text fill color.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setStrokeColor:" title="setStrokeColor:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setStrokeColor:">&ndash;&nbsp;setStrokeColor:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the text stroke color.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setStrokeColor:(CPDFGColor *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the text stroke color.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBackgroundColor:" title="setBackgroundColor:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBackgroundColor:">&ndash;&nbsp;setBackgroundColor:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the layout background color.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBackgroundColor:(CPDFGColor *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the layout background color.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorder:" title="setBorder:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorder:">&ndash;&nbsp;setBorder:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the border on all four sides.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorder:(CPDFGBorder *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the border on all four sides.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorderTop:" title="setBorderTop:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorderTop:">&ndash;&nbsp;setBorderTop:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the border on the top edge.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorderTop:(CPDFGBorder *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the border on the top edge.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorderBottom:" title="setBorderBottom:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorderBottom:">&ndash;&nbsp;setBorderBottom:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the border on the bottom edge.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorderBottom:(CPDFGBorder *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the border on the bottom edge.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorderLeft:" title="setBorderLeft:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorderLeft:">&ndash;&nbsp;setBorderLeft:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the border on the left edge.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorderLeft:(CPDFGBorder *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the border on the left edge.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorderRight:" title="setBorderRight:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorderRight:">&ndash;&nbsp;setBorderRight:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the border on the right edge.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorderRight:(CPDFGBorder *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the border on the right edge.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorderRadius:" title="setBorderRadius:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorderRadius:">&ndash;&nbsp;setBorderRadius:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the corner radius.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorderRadius:(CPDFGBorderRadius *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the corner radius.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setTextAlignment:" title="setTextAlignment:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setTextAlignment:">&ndash;&nbsp;setTextAlignment:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets alignment of text within its lines.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setTextAlignment:(CPDFGTextAlignment)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets alignment of text within its lines.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setHorizontalAlignment:" title="setHorizontalAlignment:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setHorizontalAlignment:">&ndash;&nbsp;setHorizontalAlignment:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets alignment of the element in the available width.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setHorizontalAlignment:(CPDFGHorizontalAlignment)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets alignment of the element in the available width.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/simulateBold" title="simulateBold"></a>
+	<h3 class="method-title"><code><a href="#//api/name/simulateBold">&ndash;&nbsp;simulateBold</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Enables simulated bold text.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)simulateBold</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Enables simulated bold text.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/simulateItalic" title="simulateItalic"></a>
+	<h3 class="method-title"><code><a href="#//api/name/simulateItalic">&ndash;&nbsp;simulateItalic</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Enables simulated italic text.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)simulateItalic</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Enables simulated italic text.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setUnderline" title="setUnderline"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setUnderline">&ndash;&nbsp;setUnderline</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds underlining to text.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setUnderline</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds underlining to text.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setLineThrough" title="setLineThrough"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setLineThrough">&ndash;&nbsp;setLineThrough</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds strikethrough to text.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setLineThrough</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds strikethrough to text.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFontFamily:" title="setFontFamily:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFontFamily:">&ndash;&nbsp;setFontFamily:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the preferred font family name, or several separated by commas in order of preference.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setFontFamily:(NSString *)<em>family</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the preferred font family name, or several separated by commas in order of preference.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFontFamilies:" title="setFontFamilies:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFontFamilies:">&ndash;&nbsp;setFontFamilies:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>iText setFontFamily(String&hellip;): font family names in order of preference. Names must not contain commas.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setFontFamilies:(NSArray&lt;NSString*&gt; *)<em>families</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>iText setFontFamily(String&hellip;): font family names in order of preference. Names must not contain commas.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFontColor:opacity:" title="setFontColor:opacity:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFontColor:opacity:">&ndash;&nbsp;setFontColor:opacity:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the text fill color with a separate opacity (0 transparent, 1 opaque).</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setFontColor:(CPDFGColor *)<em>value</em> opacity:(float)<em>opacity</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the text fill color with a separate opacity (0 transparent, 1 opaque).</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBackgroundColor:opacity:" title="setBackgroundColor:opacity:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBackgroundColor:opacity:">&ndash;&nbsp;setBackgroundColor:opacity:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the layout background color with a separate opacity (0 transparent, 1 opaque).</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBackgroundColor:(CPDFGColor *)<em>value</em> opacity:(float)<em>opacity</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the layout background color with a separate opacity (0 transparent, 1 opaque).</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setStrokeColor:opacity:" title="setStrokeColor:opacity:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setStrokeColor:opacity:">&ndash;&nbsp;setStrokeColor:opacity:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the text stroke color with an opacity applied through <a href="../Classes/CPDFGColor.html">CPDFGColor</a> withOpacity:. iText has only
+setStrokeColor(Color); this is a convenience for <code>setStrokeColor(color.withOpacity(opacity))</code>.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setStrokeColor:(CPDFGColor *)<em>value</em> opacity:(float)<em>opacity</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the text stroke color with an opacity applied through <a href="../Classes/CPDFGColor.html">CPDFGColor</a> withOpacity:. iText has only
+setStrokeColor(Color); this is a convenience for <code>setStrokeColor(color.withOpacity(opacity))</code>.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setUnderlineWithThickness:yPosition:" title="setUnderlineWithThickness:yPosition:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setUnderlineWithThickness:yPosition:">&ndash;&nbsp;setUnderlineWithThickness:yPosition:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Adds underlining with an explicit stroke.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setUnderlineWithThickness:(float)<em>thickness</em> yPosition:(float)<em>yPosition</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>thickness</code></th>
+						<td><p>Line thickness in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>yPosition</code></th>
+						<td><p>Offset from the baseline in points; negative values are below it.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Adds underlining with an explicit stroke.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorderTopLeftRadius:" title="setBorderTopLeftRadius:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorderTopLeftRadius:">&ndash;&nbsp;setBorderTopLeftRadius:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the top-left corner radius.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorderTopLeftRadius:(CPDFGBorderRadius *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the top-left corner radius.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorderTopRightRadius:" title="setBorderTopRightRadius:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorderTopRightRadius:">&ndash;&nbsp;setBorderTopRightRadius:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the top-right corner radius.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorderTopRightRadius:(CPDFGBorderRadius *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the top-right corner radius.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorderBottomRightRadius:" title="setBorderBottomRightRadius:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorderBottomRightRadius:">&ndash;&nbsp;setBorderBottomRightRadius:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the bottom-right corner radius.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorderBottomRightRadius:(CPDFGBorderRadius *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the bottom-right corner radius.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBorderBottomLeftRadius:" title="setBorderBottomLeftRadius:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBorderBottomLeftRadius:">&ndash;&nbsp;setBorderBottomLeftRadius:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the bottom-left corner radius.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBorderBottomLeftRadius:(CPDFGBorderRadius *)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the bottom-left corner radius.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setBaseDirection:" title="setBaseDirection:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setBaseDirection:">&ndash;&nbsp;setBaseDirection:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the base text direction (iText BASE_DIRECTION). NO_BIDI is rejected.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setBaseDirection:(CPDFGBaseDirection)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the base text direction (iText BASE_DIRECTION). NO_BIDI is rejected.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setTextRenderingMode:" title="setTextRenderingMode:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setTextRenderingMode:">&ndash;&nbsp;setTextRenderingMode:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets the text rendering mode (iText TEXT_RENDERING_MODE).</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setTextRenderingMode:(CPDFGTextRenderingMode)<em>value</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets the text rendering mode (iText TEXT_RENDERING_MODE).</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFixedPosition:bottom:width:" title="setFixedPosition:bottom:width:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFixedPosition:bottom:width:">&ndash;&nbsp;setFixedPosition:bottom:width:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Positions the element at fixed page coordinates, outside the flow, on the page where it occurs.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setFixedPosition:(float)<em>left</em> bottom:(float)<em>bottom</em> width:(float)<em>width</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>left</code></th>
+						<td><p>Left coordinate in points, from the page&rsquo;s bottom-left corner.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>bottom</code></th>
+						<td><p>Bottom coordinate in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>width</code></th>
+						<td><p>Layout width in points.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Positions the element at fixed page coordinates, outside the flow, on the page where it occurs.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFixedPosition:bottom:unitWidth:" title="setFixedPosition:bottom:unitWidth:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFixedPosition:bottom:unitWidth:">&ndash;&nbsp;setFixedPosition:bottom:unitWidth:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Like <a href="../Classes/CPDFGElementPropertyContainer.html#//api/name/setFixedPosition:bottom:width:">setFixedPosition:bottom:width:</a>, with the width in points or percent.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setFixedPosition:(float)<em>left</em> bottom:(float)<em>bottom</em> unitWidth:(CPDFGUnitValue *)<em>width</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Like <a href="../Classes/CPDFGElementPropertyContainer.html#//api/name/setFixedPosition:bottom:width:">setFixedPosition:bottom:width:</a>, with the width in points or percent.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFixedPositionOnPage:left:bottom:width:" title="setFixedPositionOnPage:left:bottom:width:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFixedPositionOnPage:left:bottom:width:">&ndash;&nbsp;setFixedPositionOnPage:left:bottom:width:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Positions the element at fixed coordinates on a specific page.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setFixedPositionOnPage:(NSInteger)<em>pageNumber</em> left:(float)<em>left</em> bottom:(float)<em>bottom</em> width:(float)<em>width</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>pageNumber</code></th>
+						<td><p>One-based page number.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>left</code></th>
+						<td><p>Left coordinate in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>bottom</code></th>
+						<td><p>Bottom coordinate in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>width</code></th>
+						<td><p>Layout width in points.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Positions the element at fixed coordinates on a specific page.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setRelativePosition:top:right:bottom:" title="setRelativePosition:top:right:bottom:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setRelativePosition:top:right:bottom:">&ndash;&nbsp;setRelativePosition:top:right:bottom:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Offsets the element relative to its normal layout position.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setRelativePosition:(float)<em>left</em> top:(float)<em>top</em> right:(float)<em>right</em> bottom:(float)<em>bottom</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>left</code></th>
+						<td><p>Left-side offset in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>top</code></th>
+						<td><p>Top-side offset in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>right</code></th>
+						<td><p>Right-side offset in points.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>bottom</code></th>
+						<td><p>Bottom-side offset in points.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Offsets the element relative to its normal layout position.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLayout.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setFixedPositionLeft:bottom:width:" title="setFixedPositionLeft:bottom:width:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setFixedPositionLeft:bottom:width:">&ndash;&nbsp;setFixedPositionLeft:bottom:width:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setFixedPositionLeft:(float)<em>left</em> bottom:(float)<em>bottom</em> width:(float)<em>width</em></code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setRelativePositionLeft:top:right:bottom:" title="setRelativePositionLeft:top:right:bottom:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setRelativePositionLeft:top:right:bottom:">&ndash;&nbsp;setRelativePositionLeft:top:right:bottom:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)setRelativePositionLeft:(float)<em>left</em> top:(float)<em>top</em> right:(float)<em>right</em> bottom:(float)<em>bottom</em></code></div>
+
+		    
+		</div>
+	</div>
+</div>
+						</div>
+						
+					</div>
+					
+					
+
+                    
+                    
+          
+				</main>
+
+				<footer>
+					<div class="footer-copyright">
+						
+						<p class="copyright">Copyright &copy; 2026 PDF Technologies, Inc. All rights reserved. Updated: 2026-12-15</p>
+						
+						
+						<p class="generator">Generated by <a href="http://appledoc.gentlebytes.com">appledoc 2.2.1 (build 1334)</a>.</p>
+						
+					</div>
+				</footer>
+			</div>
+		</div>
+	</article>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>

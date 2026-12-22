@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+
+	<title>CPDFGLicense Class Reference</title>
+
+	<link rel="stylesheet" href="../css/style.css">
+	<meta name="viewport" content="initial-scale=1, maximum-scale=1.4">
+	<meta name="generator" content="appledoc 2.2.1 (build 1334)">
+</head>
+<body class="appledoc">
+	<header>
+		<div class="container" class="hide-in-xcode">
+			
+			<h1 id="library-title">
+				<a href="../index.html">ComPDF Generation for iOS </a>
+			</h1>
+
+			<p id="developer-home">
+				<a href="../index.html">PDF Technologies, Inc.</a>
+			</p>
+			
+		</div>
+	</header>
+
+	<aside>
+		<div class="container">
+			<nav>
+				<ul id="header-buttons" role="toolbar">
+					<li><a href="../index.html">Index</a></li>
+<li><a href="../hierarchy.html">Hierarchy</a></li>
+
+					<li id="on-this-page" role="navigation">
+						<label>
+							On This Page
+
+							<div class="chevron">
+								<div class="chevy chevron-left"></div>
+								<div class="chevy chevron-right"></div>
+							</div>
+
+							<select id="jump-to">
+	<option value="top">Jump To&#133;</option>
+	
+	<option value="overview">Overview</option>
+	
+
+	
+	
+	<option value="tasks">Tasks</option>
+	
+	
+
+	
+	
+
+	
+	<optgroup label="Class Methods">
+		
+		<option value="//api/name/destroyAfterStoppingAllClients">+ destroyAfterStoppingAllClients</option>
+		
+		<option value="//api/name/hasEmailPermission">+ hasEmailPermission</option>
+		
+		<option value="//api/name/hasHTMLPermission">+ hasHTMLPermission</option>
+		
+		<option value="//api/name/hasLayoutPermission">+ hasLayoutPermission</option>
+		
+		<option value="//api/name/hasPermission:">+ hasPermission:</option>
+		
+		<option value="//api/name/new">+ new</option>
+		
+	</optgroup>
+	
+
+	
+	<optgroup label="Instance Methods">
+		
+		<option value="//api/name/init">- init</option>
+		
+	</optgroup>
+	
+	
+</select>
+						</label>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</aside>
+
+	<article>
+		<div id="overview_contents" class="container">
+			<div id="content">
+				<main role="main">
+					<h1 class="title">CPDFGLicense Class Reference</h1>
+
+					
+					<div class="section section-specification"><table cellspacing="0"><tbody>
+						<tr>
+	<th>Inherits from</th>
+	<td>NSObject</td>
+</tr><tr>
+	<th>Declared in</th>
+	<td>CPDFGLicense.h</td>
+</tr>
+						</tbody></table></div>
+					
+
+                    
+					
+					<div class="section section-overview">
+						<a title="Overview" name="overview"></a>
+						<h2 class="subtitle subtitle-overview">Overview</h2>
+						<p>Process-wide permission queries for Generation output.
+Generation reuses the host ComPDFKit license: authorize ComPDFKit through its normal flow;
+this class does not initialize a license.</p>
+					</div>
+					
+					
+
+					
+					
+					<div class="section section-tasks">
+						<a title="Tasks" name="tasks"></a>
+						
+
+						
+						
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/init" title="init"></a>
+	<h3 class="method-title"><code><a href="#//api/name/init">&ndash;&nbsp;init</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)init</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/new" title="new"></a>
+	<h3 class="method-title"><code><a href="#//api/name/new">+&nbsp;new</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>+ (instancetype)new</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/hasHTMLPermission" title="hasHTMLPermission"></a>
+	<h3 class="method-title"><code><a href="#//api/name/hasHTMLPermission">+&nbsp;hasHTMLPermission</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns YES only when the host ComPDFKit PDF Core is initialized and has an available license,
+the same condition the HTML and Layout PDF outputs require.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (BOOL)hasHTMLPermission</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns YES only when the host ComPDFKit PDF Core is initialized and has an available license,
+the same condition the HTML and Layout PDF outputs require.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLicense.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/hasLayoutPermission" title="hasLayoutPermission"></a>
+	<h3 class="method-title"><code><a href="#//api/name/hasLayoutPermission">+&nbsp;hasLayoutPermission</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns YES only when the host ComPDFKit PDF Core is initialized and has an available license:
+the condition every Layout output path checks when a Document (<a href="../Classes/CPDFGDocument.html">CPDFGDocument</a>) is created, whether from a
+PdfWriter (initWithWriter:, initWithWriter:pageSize:) or a PdfDocument (initWithPdfDocument:,
+initWithPdfDocument:pageSize:), for data, file and CPDFDocument writers alike. When this returns NO, those
+initializers fail with CPDFGErrorDomain code 1 (CPDFGErrorLicense), the writer stays without output and an
+existing target file is left unchanged. A nil argument or a writer already in use is reported before the
+license check.
+The host reports one license flag, so <a href="#//api/name/hasHTMLPermission">hasHTMLPermission</a>, hasLayoutPermission and <a href="#//api/name/hasEmailPermission">hasEmailPermission</a>
+currently always return the same value.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (BOOL)hasLayoutPermission</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns YES only when the host ComPDFKit PDF Core is initialized and has an available license:
+the condition every Layout output path checks when a Document (<a href="../Classes/CPDFGDocument.html">CPDFGDocument</a>) is created, whether from a
+PdfWriter (initWithWriter:, initWithWriter:pageSize:) or a PdfDocument (initWithPdfDocument:,
+initWithPdfDocument:pageSize:), for data, file and CPDFDocument writers alike. When this returns NO, those
+initializers fail with CPDFGErrorDomain code 1 (CPDFGErrorLicense), the writer stays without output and an
+existing target file is left unchanged. A nil argument or a writer already in use is reported before the
+license check.
+The host reports one license flag, so <a href="#//api/name/hasHTMLPermission">hasHTMLPermission</a>, hasLayoutPermission and <a href="#//api/name/hasEmailPermission">hasEmailPermission</a>
+currently always return the same value.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLicense.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/hasEmailPermission" title="hasEmailPermission"></a>
+	<h3 class="method-title"><code><a href="#//api/name/hasEmailPermission">+&nbsp;hasEmailPermission</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns YES only when the host ComPDFKit PDF Core is initialized and has an available license:
+the condition every EmailConverter entry checks, including the HTML-only ones (convertToHTML from a file or
+Data) as well as writePDF, pdf and convertToDocument. When this returns NO, those entries complete with
+CPDFGEmailConverterErrorDomain code -7 (CPDFGEmailConverterErrorLicense) and produce no output; invalid
+arguments (-1) and reentrant calls (-14) are reported before the license check.
+The host reports one license flag, so <a href="#//api/name/hasHTMLPermission">hasHTMLPermission</a>, <a href="#//api/name/hasLayoutPermission">hasLayoutPermission</a> and hasEmailPermission
+currently always return the same value.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (BOOL)hasEmailPermission</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns YES only when the host ComPDFKit PDF Core is initialized and has an available license:
+the condition every EmailConverter entry checks, including the HTML-only ones (convertToHTML from a file or
+Data) as well as writePDF, pdf and convertToDocument. When this returns NO, those entries complete with
+CPDFGEmailConverterErrorDomain code -7 (CPDFGEmailConverterErrorLicense) and produce no output; invalid
+arguments (-1) and reentrant calls (-14) are reported before the license check.
+The host reports one license flag, so <a href="#//api/name/hasHTMLPermission">hasHTMLPermission</a>, <a href="#//api/name/hasLayoutPermission">hasLayoutPermission</a> and hasEmailPermission
+currently always return the same value.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLicense.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/hasPermission:" title="hasPermission:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/hasPermission:">+&nbsp;hasPermission:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns YES only when the host ComPDFKit PDF Core is initialized and has an available license.
+The host reports a single license availability flag, so every permission identifier is
+answered by that flag rather than by a per-module check.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (BOOL)hasPermission:(uint32_t)<em>permission</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns YES only when the host ComPDFKit PDF Core is initialized and has an available license.
+The host reports a single license availability flag, so every permission identifier is
+answered by that flag rather than by a per-module check.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLicense.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/destroyAfterStoppingAllClients" title="destroyAfterStoppingAllClients"></a>
+	<h3 class="method-title"><code><a href="#//api/name/destroyAfterStoppingAllClients">+&nbsp;destroyAfterStoppingAllClients</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Kept for source compatibility. Generation no longer initializes a license, so this does nothing.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)destroyAfterStoppingAllClients</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Kept for source compatibility. Generation no longer initializes a license, so this does nothing.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGLicense.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div>
+						</div>
+						
+					</div>
+					
+					
+
+                    
+                    
+          
+				</main>
+
+				<footer>
+					<div class="footer-copyright">
+						
+						<p class="copyright">Copyright &copy; 2026 PDF Technologies, Inc. All rights reserved. Updated: 2026-12-15</p>
+						
+						
+						<p class="generator">Generated by <a href="http://appledoc.gentlebytes.com">appledoc 2.2.1 (build 1334)</a>.</p>
+						
+					</div>
+				</footer>
+			</div>
+		</div>
+	</article>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>

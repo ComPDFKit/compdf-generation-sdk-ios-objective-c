@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+
+	<title>CPDFGHTMLConverter Class Reference</title>
+
+	<link rel="stylesheet" href="../css/style.css">
+	<meta name="viewport" content="initial-scale=1, maximum-scale=1.4">
+	<meta name="generator" content="appledoc 2.2.1 (build 1334)">
+</head>
+<body class="appledoc">
+	<header>
+		<div class="container" class="hide-in-xcode">
+			
+			<h1 id="library-title">
+				<a href="../index.html">ComPDF Generation for iOS </a>
+			</h1>
+
+			<p id="developer-home">
+				<a href="../index.html">PDF Technologies, Inc.</a>
+			</p>
+			
+		</div>
+	</header>
+
+	<aside>
+		<div class="container">
+			<nav>
+				<ul id="header-buttons" role="toolbar">
+					<li><a href="../index.html">Index</a></li>
+<li><a href="../hierarchy.html">Hierarchy</a></li>
+
+					<li id="on-this-page" role="navigation">
+						<label>
+							On This Page
+
+							<div class="chevron">
+								<div class="chevy chevron-left"></div>
+								<div class="chevy chevron-right"></div>
+							</div>
+
+							<select id="jump-to">
+	<option value="top">Jump To&#133;</option>
+	
+	<option value="overview">Overview</option>
+	
+
+	
+	
+	<option value="tasks">Tasks</option>
+	
+	
+
+	
+	
+
+	
+	<optgroup label="Class Methods">
+		
+		<option value="//api/name/convertToDocumentFromFile:properties:completion:">+ convertToDocumentFromFile:properties:completion:</option>
+		
+		<option value="//api/name/convertToDocumentFromHTML:properties:completion:">+ convertToDocumentFromHTML:properties:completion:</option>
+		
+		<option value="//api/name/convertToElement:error:">+ convertToElement:error:</option>
+		
+		<option value="//api/name/new">+ new</option>
+		
+		<option value="//api/name/pdfFromFile:properties:completion:">+ pdfFromFile:properties:completion:</option>
+		
+		<option value="//api/name/pdfFromHTML:properties:completion:">+ pdfFromHTML:properties:completion:</option>
+		
+		<option value="//api/name/renderTemplate:json:completion:">+ renderTemplate:json:completion:</option>
+		
+		<option value="//api/name/renderTemplateFile:jsonFile:to:completion:">+ renderTemplateFile:jsonFile:to:completion:</option>
+		
+		<option value="//api/name/writePDFFromFile:to:properties:completion:">+ writePDFFromFile:to:properties:completion:</option>
+		
+		<option value="//api/name/writePDFFromHTML:to:properties:completion:">+ writePDFFromHTML:to:properties:completion:</option>
+		
+	</optgroup>
+	
+
+	
+	<optgroup label="Instance Methods">
+		
+		<option value="//api/name/init">- init</option>
+		
+	</optgroup>
+	
+	
+</select>
+						</label>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</aside>
+
+	<article>
+		<div id="overview_contents" class="container">
+			<div id="content">
+				<main role="main">
+					<h1 class="title">CPDFGHTMLConverter Class Reference</h1>
+
+					
+					<div class="section section-specification"><table cellspacing="0"><tbody>
+						<tr>
+	<th>Inherits from</th>
+	<td>NSObject</td>
+</tr><tr>
+	<th>Declared in</th>
+	<td>CPDFGHTMLConverter.h</td>
+</tr>
+						</tbody></table></div>
+					
+
+                    
+					
+					<div class="section section-overview">
+						<a title="Overview" name="overview"></a>
+						<h2 class="subtitle subtitle-overview">Overview</h2>
+						<p>HTML conversion and template rendering require an authorized ComPDFKit host.
+Work is serialized in the background. Each request captures its configuration
+at submission; nil uses native defaults.
+Completion normally runs on a background concurrent queue. A call reentered
+from a native resource callback completes synchronously on that callback thread
+with the native busy code rather than queueing another conversion.
+The native conversion runs on an internal thread with a large stack (deeply nested markup would
+overflow a 512 KiB GCD worker stack), so resource-loader callbacks arrive on that thread.</p>
+					</div>
+					
+					
+
+					
+					
+					<div class="section section-tasks">
+						<a title="Tasks" name="tasks"></a>
+						
+
+						
+						<h2 class="task-title">Other Methods</h2>
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/init" title="init"></a>
+	<h3 class="method-title"><code><a href="#//api/name/init">&ndash;&nbsp;init</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>- (instancetype)init</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/new" title="new"></a>
+	<h3 class="method-title"><code><a href="#//api/name/new">+&nbsp;new</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>+ (instancetype)new</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/pdfFromHTML:properties:completion:" title="pdfFromHTML:properties:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/pdfFromHTML:properties:completion:">+&nbsp;pdfFromHTML:properties:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts a nonempty HTML string using UTF-8; embedded NUL is rejected.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)pdfFromHTML:(NSString *)<em>html</em> properties:(nullable CPDFGHTMLConverterProperties *)<em>properties</em> completion:(void ( ^ ) ( NSData *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>html</code></th>
+						<td><p>Source markup.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>properties</code></th>
+						<td><p>Optional conversion settings.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>completion</code></th>
+						<td><p>Receives PDF data (up to 64 MiB) or nil data and an error. Larger output fails with
+CPDFGHTMLConverterErrorOutputLimit after the conversion has finished; use writePDF or convertToDocument instead.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/pdfFromFile:properties:completion:" title="pdfFromFile:properties:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/pdfFromFile:properties:completion:">+&nbsp;pdfFromFile:properties:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts a local HTML file using native encoding detection.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)pdfFromFile:(NSURL *)<em>file</em> properties:(nullable CPDFGHTMLConverterProperties *)<em>properties</em> completion:(void ( ^ ) ( NSData *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>file</code></th>
+						<td><p>Source file URL. Relative resources default to its containing directory.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>properties</code></th>
+						<td><p>Optional settings; a base URI overrides the default resource root.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>completion</code></th>
+						<td><p>Receives PDF data (up to 64 MiB) or nil data and an error. Larger output fails with
+CPDFGHTMLConverterErrorOutputLimit after the conversion has finished; use writePDF or convertToDocument instead.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/writePDFFromHTML:to:properties:completion:" title="writePDFFromHTML:to:properties:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/writePDFFromHTML:to:properties:completion:">+&nbsp;writePDFFromHTML:to:properties:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts a nonempty HTML string using UTF-8; embedded NUL is rejected.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)writePDFFromHTML:(NSString *)<em>html</em> to:(NSURL *)<em>output</em> properties:(nullable CPDFGHTMLConverterProperties *)<em>properties</em> completion:(void ( ^ ) ( NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>html</code></th>
+						<td><p>Source markup.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>output</code></th>
+						<td><p>Local PDF destination. An existing file is replaced only on success.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>properties</code></th>
+						<td><p>Optional conversion settings.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>completion</code></th>
+						<td><p>Receives nil on success or an error on failure.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/writePDFFromFile:to:properties:completion:" title="writePDFFromFile:to:properties:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/writePDFFromFile:to:properties:completion:">+&nbsp;writePDFFromFile:to:properties:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts a local HTML file using native encoding and relative resource rules.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)writePDFFromFile:(NSURL *)<em>file</em> to:(NSURL *)<em>output</em> properties:(nullable CPDFGHTMLConverterProperties *)<em>properties</em> completion:(void ( ^ ) ( NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>file</code></th>
+						<td><p>Source file URL.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>output</code></th>
+						<td><p>Local PDF destination. An existing file is replaced only on success.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>properties</code></th>
+						<td><p>Optional conversion settings.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>completion</code></th>
+						<td><p>Receives nil on success or an error on failure.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/convertToDocumentFromHTML:properties:completion:" title="convertToDocumentFromHTML:properties:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/convertToDocumentFromHTML:properties:completion:">+&nbsp;convertToDocumentFromHTML:properties:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts a nonempty HTML string (UTF-8, embedded NUL rejected) directly into a ComPDFKit document.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)convertToDocumentFromHTML:(NSString *)<em>html</em> properties:(nullable CPDFGHTMLConverterProperties *)<em>properties</em> completion:(void ( ^ ) ( CPDFDocument *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>html</code></th>
+						<td><p>Source markup.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>properties</code></th>
+						<td><p>Optional conversion settings.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>completion</code></th>
+						<td><p>Receives the document or nil and an error.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>The PDF Core document produced by the conversion is handed over to the returned CPDFDocument;
+nothing is saved or reparsed and no file is written. The document has no documentURL: save it with
+-writeToURL:isSaveFontSubset: (a full save to an explicit path). Requires the same host ComPDFKit authorization as the PDF
+outputs and fails with -9 when the host is not licensed. The 64 MiB in-memory limit of pdfFromHTML does not apply.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/convertToDocumentFromFile:properties:completion:" title="convertToDocumentFromFile:properties:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/convertToDocumentFromFile:properties:completion:">+&nbsp;convertToDocumentFromFile:properties:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Converts a local HTML file directly into a ComPDFKit document; see convertToDocumentFromHTML.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)convertToDocumentFromFile:(NSURL *)<em>file</em> properties:(nullable CPDFGHTMLConverterProperties *)<em>properties</em> completion:(void ( ^ ) ( CPDFDocument *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>file</code></th>
+						<td><p>Source file URL. Relative resources default to its containing directory.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>properties</code></th>
+						<td><p>Optional settings; a base URI overrides the default resource root.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>completion</code></th>
+						<td><p>Receives the document or nil and an error.</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/renderTemplate:json:completion:" title="renderTemplate:json:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/renderTemplate:json:completion:">+&nbsp;renderTemplate:json:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Renders an HTML template with JSON and returns HTML, not PDF.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)renderTemplate:(NSString *)<em>html</em> json:(NSString *)<em>json</em> completion:(void ( ^ ) ( NSString *_Nullable , NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>html</code></th>
+						<td><p>Nonempty template text; embedded NUL is rejected.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>json</code></th>
+						<td><p>Nonempty JSON text; embedded NUL is rejected.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>completion</code></th>
+						<td><p>Receives rendered HTML or nil and an error. The native UTF-8 output buffer
+is limited to 64 MiB; larger output fails with CPDFGHTMLConverterErrorOutputLimit
+during rendering. Use <a href="#//api/name/renderTemplateFile:jsonFile:to:completion:">renderTemplateFile:jsonFile:to:completion:</a> for larger output.
+The Core host renderer reports malformed JSON as a template rendering failure (-8).</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/renderTemplateFile:jsonFile:to:completion:" title="renderTemplateFile:jsonFile:to:completion:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/renderTemplateFile:jsonFile:to:completion:">+&nbsp;renderTemplateFile:jsonFile:to:completion:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Renders an HTML template file with a JSON data file and writes the rendered HTML (not PDF) to a file.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (void)renderTemplateFile:(NSURL *)<em>templateFile</em> jsonFile:(NSURL *)<em>jsonFile</em> to:(NSURL *)<em>output</em> completion:(void ( ^ ) ( NSError *_Nullable ))<em>completion</em></code></div>
+
+		    
+			
+			<div class="method-subsection arguments-section parameters">
+				<h4 class="method-subtitle parameter-title">Parameters</h4>
+				<table class="argument-def parameter-def">
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>templateFile</code></th>
+						<td><p>Local template file URL.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>jsonFile</code></th>
+						<td><p>Local JSON data file URL.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>output</code></th>
+						<td><p>Local HTML destination; its directory must exist. An existing file is replaced only on success.</p></td>
+					</tr>
+				
+					<tr>
+						<th scope="row" class="argument-name"><code>completion</code></th>
+						<td><p>Receives nil on success or an error in CPDFGHTMLConverterErrorDomain. Non-local URLs
+return -5. The native renderer reports -1 for input or output I/O failures and -8 for rendering failures,
+including malformed JSON. The wrapper returns -4 if it cannot create the staging directory or move the
+rendered HTML into place. Authorization failures return a license code (-9 to -12).</p></td>
+					</tr>
+				
+				</table>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Uses the engine&rsquo;s path-based renderer, so neither input nor output passes through memory and
+the 64 MiB limit of the string variant does not apply. Template syntax and authorization are the same as for
+<a href="#//api/name/renderTemplate:json:completion:">renderTemplate:json:completion:</a>. An unlicensed host returns -9.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div>
+						</div>
+						
+
+						<a title="Layout Methods" name="task_Layout Methods"></a>
+						<h2 class="task-title">Layout Methods</h2>
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/convertToElement:error:" title="convertToElement:error:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/convertToElement:error:">+&nbsp;convertToElement:error:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Synchronously parses nonblank UTF-8 HTML without embedded NUL into a detached, editable tree.
+No PDF is rendered. Failures use CPDFGErrorDomain. Confine the tree to one thread.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>+ (nullable CPDFGImportedElement *)convertToElement:(NSString *)<em>html</em> error:(NSError **)<em>error</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Synchronously parses nonblank UTF-8 HTML without embedded NUL into a detached, editable tree.
+No PDF is rendered. Failures use CPDFGErrorDomain. Confine the tree to one thread.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverter.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div>
+						</div>
+						
+					</div>
+					
+					
+
+                    
+                    
+          
+				</main>
+
+				<footer>
+					<div class="footer-copyright">
+						
+						<p class="copyright">Copyright &copy; 2026 PDF Technologies, Inc. All rights reserved. Updated: 2026-12-15</p>
+						
+						
+						<p class="generator">Generated by <a href="http://appledoc.gentlebytes.com">appledoc 2.2.1 (build 1334)</a>.</p>
+						
+					</div>
+				</footer>
+			</div>
+		</div>
+	</article>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>

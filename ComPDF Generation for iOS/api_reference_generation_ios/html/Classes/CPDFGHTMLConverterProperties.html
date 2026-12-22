@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+
+	<title>CPDFGHTMLConverterProperties Class Reference</title>
+
+	<link rel="stylesheet" href="../css/style.css">
+	<meta name="viewport" content="initial-scale=1, maximum-scale=1.4">
+	<meta name="generator" content="appledoc 2.2.1 (build 1334)">
+</head>
+<body class="appledoc">
+	<header>
+		<div class="container" class="hide-in-xcode">
+			
+			<h1 id="library-title">
+				<a href="../index.html">ComPDF Generation for iOS </a>
+			</h1>
+
+			<p id="developer-home">
+				<a href="../index.html">PDF Technologies, Inc.</a>
+			</p>
+			
+		</div>
+	</header>
+
+	<aside>
+		<div class="container">
+			<nav>
+				<ul id="header-buttons" role="toolbar">
+					<li><a href="../index.html">Index</a></li>
+<li><a href="../hierarchy.html">Hierarchy</a></li>
+
+					<li id="on-this-page" role="navigation">
+						<label>
+							On This Page
+
+							<div class="chevron">
+								<div class="chevy chevron-left"></div>
+								<div class="chevy chevron-right"></div>
+							</div>
+
+							<select id="jump-to">
+	<option value="top">Jump To&#133;</option>
+	
+	<option value="overview">Overview</option>
+	
+
+	
+	
+	<option value="tasks">Tasks</option>
+	
+	
+
+	
+	
+	<optgroup label="Properties">
+		
+		<option value="//api/name/baseURI">baseURI</option>
+		
+		<option value="//api/name/charset">charset</option>
+		
+		<option value="//api/name/displayHeaderFooter">displayHeaderFooter</option>
+		
+		<option value="//api/name/fontCount">fontCount</option>
+		
+		<option value="//api/name/fontProvider">fontProvider</option>
+		
+		<option value="//api/name/footerTemplate">footerTemplate</option>
+		
+		<option value="//api/name/generateDocumentOutline">generateDocumentOutline</option>
+		
+		<option value="//api/name/headerFooterBaseURI">headerFooterBaseURI</option>
+		
+		<option value="//api/name/headerFooterDate">headerFooterDate</option>
+		
+		<option value="//api/name/headerFooterTitle">headerFooterTitle</option>
+		
+		<option value="//api/name/headerFooterURL">headerFooterURL</option>
+		
+		<option value="//api/name/headerTemplate">headerTemplate</option>
+		
+		<option value="//api/name/mediaType">mediaType</option>
+		
+		<option value="//api/name/pageMarginBottom">pageMarginBottom</option>
+		
+		<option value="//api/name/pageMarginLeft">pageMarginLeft</option>
+		
+		<option value="//api/name/pageMarginRight">pageMarginRight</option>
+		
+		<option value="//api/name/pageMarginTop">pageMarginTop</option>
+		
+		<option value="//api/name/pageSize">pageSize</option>
+		
+		<option value="//api/name/resourceLoader">resourceLoader</option>
+		
+		<option value="//api/name/skipLeadingNumberedPages">skipLeadingNumberedPages</option>
+		
+		<option value="//api/name/skipLeadingTemplatePages">skipLeadingTemplatePages</option>
+		
+	</optgroup>
+	
+
+	
+
+	
+	<optgroup label="Instance Methods">
+		
+		<option value="//api/name/addFontFromData:">- addFontFromData:</option>
+		
+		<option value="//api/name/addFontFromFile:">- addFontFromFile:</option>
+		
+		<option value="//api/name/init">- init</option>
+		
+		<option value="//api/name/removeAllFonts">- removeAllFonts</option>
+		
+		<option value="//api/name/setCharset:">- setCharset:</option>
+		
+		<option value="//api/name/setHeaderFooterDisplayed:headerTemplate:footerTemplate:baseURI:title:url:date:skipLeadingTemplatePages:skipLeadingNumberedPages:">- setHeaderFooterDisplayed:headerTemplate:footerTemplate:baseURI:title:url:date:skipLeadingTemplatePages:skipLeadingNumberedPages:</option>
+		
+		<option value="//api/name/setPageMarginsWithTop:right:bottom:left:">- setPageMarginsWithTop:right:bottom:left:</option>
+		
+	</optgroup>
+	
+	
+</select>
+						</label>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</aside>
+
+	<article>
+		<div id="overview_contents" class="container">
+			<div id="content">
+				<main role="main">
+					<h1 class="title">CPDFGHTMLConverterProperties Class Reference</h1>
+
+					
+					<div class="section section-specification"><table cellspacing="0"><tbody>
+						<tr>
+	<th>Inherits from</th>
+	<td>NSObject</td>
+</tr><tr>
+	<th>Declared in</th>
+	<td>CPDFGHTMLConverterProperties.h</td>
+</tr>
+						</tbody></table></div>
+					
+
+                    
+					
+					<div class="section section-overview">
+						<a title="Overview" name="overview"></a>
+						<h2 class="subtitle subtitle-overview">Overview</h2>
+						<p>HTML converter configuration. In-flight conversions do not observe subsequent edits.</p>
+					</div>
+					
+					
+
+					
+					
+					<div class="section section-tasks">
+						<a title="Tasks" name="tasks"></a>
+						
+
+						
+						
+
+						<div class="task-list">
+							<div class="section-method">
+	<a name="//api/name/init" title="init"></a>
+	<h3 class="method-title"><code><a href="#//api/name/init">&ndash;&nbsp;init</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Returns nil if the native configuration could not be allocated.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (nullable instancetype)init</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Returns nil if the native configuration could not be allocated.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/baseURI" title="baseURI"></a>
+	<h3 class="method-title"><code><a href="#//api/name/baseURI">&nbsp;&nbsp;baseURI</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Resource root for the default loader. Nil clears it. The default loader reads only local
+files within the root (the working directory if unspecified) and does not fetch remote URLs.
+When unset, conversion from a file uses the input file directory.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>@property (nullable, nonatomic, copy) NSString *baseURI</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Resource root for the default loader. Nil clears it. The default loader reads only local
+files within the root (the working directory if unspecified) and does not fetch remote URLs.
+When unset, conversion from a file uses the input file directory.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/pageSize" title="pageSize"></a>
+	<h3 class="method-title"><code><a href="#//api/name/pageSize">&nbsp;&nbsp;pageSize</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Output size in whole PDF points. Defaults to A4 (595 x 842).
+Nonpositive, fractional, nonfinite or out-of-range dimensions invalidate the configuration
+for conversion; assigning a valid size restores it.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic) CGSize pageSize</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Output size in whole PDF points. Defaults to A4 (595 x 842).
+Nonpositive, fractional, nonfinite or out-of-range dimensions invalidate the configuration
+for conversion; assigning a valid size restores it.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setPageMarginsWithTop:right:bottom:left:" title="setPageMarginsWithTop:right:bottom:left:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setPageMarginsWithTop:right:bottom:left:">&ndash;&nbsp;setPageMarginsWithTop:right:bottom:left:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Sets nonnegative margins in whole CSS pixels. Explicit CSS @page margins take precedence.
+Returns NO and keeps the previous margins if a value is invalid.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setPageMarginsWithTop:(NSInteger)<em>top</em> right:(NSInteger)<em>right</em> bottom:(NSInteger)<em>bottom</em> left:(NSInteger)<em>left</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Sets nonnegative margins in whole CSS pixels. Explicit CSS @page margins take precedence.
+Returns NO and keeps the previous margins if a value is invalid.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/pageMarginTop" title="pageMarginTop"></a>
+	<h3 class="method-title"><code><a href="#//api/name/pageMarginTop">&nbsp;&nbsp;pageMarginTop</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Margins from the last successful setPageMargins call, in CSS pixels. Default 0 (the native default).
+These report the configuration only; CSS @page margins in the document still take precedence.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic, readonly) NSInteger pageMarginTop</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Margins from the last successful setPageMargins call, in CSS pixels. Default 0 (the native default).
+These report the configuration only; CSS @page margins in the document still take precedence.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/pageMarginRight" title="pageMarginRight"></a>
+	<h3 class="method-title"><code><a href="#//api/name/pageMarginRight">&nbsp;&nbsp;pageMarginRight</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic, readonly) NSInteger pageMarginRight</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/pageMarginBottom" title="pageMarginBottom"></a>
+	<h3 class="method-title"><code><a href="#//api/name/pageMarginBottom">&nbsp;&nbsp;pageMarginBottom</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic, readonly) NSInteger pageMarginBottom</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/pageMarginLeft" title="pageMarginLeft"></a>
+	<h3 class="method-title"><code><a href="#//api/name/pageMarginLeft">&nbsp;&nbsp;pageMarginLeft</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic, readonly) NSInteger pageMarginLeft</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setHeaderFooterDisplayed:headerTemplate:footerTemplate:baseURI:title:url:date:skipLeadingTemplatePages:skipLeadingNumberedPages:" title="setHeaderFooterDisplayed:headerTemplate:footerTemplate:baseURI:title:url:date:skipLeadingTemplatePages:skipLeadingNumberedPages:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setHeaderFooterDisplayed:headerTemplate:footerTemplate:baseURI:title:url:date:skipLeadingTemplatePages:skipLeadingNumberedPages:">&ndash;&nbsp;setHeaderFooterDisplayed:headerTemplate:footerTemplate:baseURI:title:url:date:skipLeadingTemplatePages:skipLeadingNumberedPages:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Configures the template bands and optional template variables. Empty templates use the native
+defaults; use <div></div> to suppress a band. The skip counts must be nonnegative.
+Returns NO and keeps the previous options if a value is invalid.
+The base URI applies to template resources; title, URL, and date are template values.
+<a href="#//api/name/skipLeadingTemplatePages">skipLeadingTemplatePages</a> omits bands on initial pages; <a href="#//api/name/skipLeadingNumberedPages">skipLeadingNumberedPages</a> controls
+how many initial pages are excluded from page numbering.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setHeaderFooterDisplayed:(BOOL)<em>display</em> headerTemplate:(nullable NSString *)<em>headerTemplate</em> footerTemplate:(nullable NSString *)<em>footerTemplate</em> baseURI:(nullable NSString *)<em>baseURI</em> title:(nullable NSString *)<em>title</em> url:(nullable NSString *)<em>url</em> date:(nullable NSString *)<em>date</em> skipLeadingTemplatePages:(NSInteger)<em>skipLeadingTemplatePages</em> skipLeadingNumberedPages:(NSInteger)<em>skipLeadingNumberedPages</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Configures the template bands and optional template variables. Empty templates use the native
+defaults; use <div></div> to suppress a band. The skip counts must be nonnegative.
+Returns NO and keeps the previous options if a value is invalid.
+The base URI applies to template resources; title, URL, and date are template values.
+<a href="#//api/name/skipLeadingTemplatePages">skipLeadingTemplatePages</a> omits bands on initial pages; <a href="#//api/name/skipLeadingNumberedPages">skipLeadingNumberedPages</a> controls
+how many initial pages are excluded from page numbering.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/displayHeaderFooter" title="displayHeaderFooter"></a>
+	<h3 class="method-title"><code><a href="#//api/name/displayHeaderFooter">&nbsp;&nbsp;displayHeaderFooter</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Values from the last successful setHeaderFooter call (the native defaults before one: not displayed,
+nil strings, zero skip counts). Nil and empty strings are equivalent and read back as nil.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic, readonly) BOOL displayHeaderFooter</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Values from the last successful setHeaderFooter call (the native defaults before one: not displayed,
+nil strings, zero skip counts). Nil and empty strings are equivalent and read back as nil.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/headerTemplate" title="headerTemplate"></a>
+	<h3 class="method-title"><code><a href="#//api/name/headerTemplate">&nbsp;&nbsp;headerTemplate</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nullable, nonatomic, readonly, copy) NSString *headerTemplate</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/footerTemplate" title="footerTemplate"></a>
+	<h3 class="method-title"><code><a href="#//api/name/footerTemplate">&nbsp;&nbsp;footerTemplate</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nullable, nonatomic, readonly, copy) NSString *footerTemplate</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/headerFooterBaseURI" title="headerFooterBaseURI"></a>
+	<h3 class="method-title"><code><a href="#//api/name/headerFooterBaseURI">&nbsp;&nbsp;headerFooterBaseURI</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nullable, nonatomic, readonly, copy) NSString *headerFooterBaseURI</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/headerFooterTitle" title="headerFooterTitle"></a>
+	<h3 class="method-title"><code><a href="#//api/name/headerFooterTitle">&nbsp;&nbsp;headerFooterTitle</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nullable, nonatomic, readonly, copy) NSString *headerFooterTitle</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/headerFooterURL" title="headerFooterURL"></a>
+	<h3 class="method-title"><code><a href="#//api/name/headerFooterURL">&nbsp;&nbsp;headerFooterURL</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nullable, nonatomic, readonly, copy) NSString *headerFooterURL</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/headerFooterDate" title="headerFooterDate"></a>
+	<h3 class="method-title"><code><a href="#//api/name/headerFooterDate">&nbsp;&nbsp;headerFooterDate</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nullable, nonatomic, readonly, copy) NSString *headerFooterDate</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/skipLeadingTemplatePages" title="skipLeadingTemplatePages"></a>
+	<h3 class="method-title"><code><a href="#//api/name/skipLeadingTemplatePages">&nbsp;&nbsp;skipLeadingTemplatePages</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic, readonly) NSInteger skipLeadingTemplatePages</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/skipLeadingNumberedPages" title="skipLeadingNumberedPages"></a>
+	<h3 class="method-title"><code><a href="#//api/name/skipLeadingNumberedPages">&nbsp;&nbsp;skipLeadingNumberedPages</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic, readonly) NSInteger skipLeadingNumberedPages</code></div>
+
+		    
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/generateDocumentOutline" title="generateDocumentOutline"></a>
+	<h3 class="method-title"><code><a href="#//api/name/generateDocumentOutline">&nbsp;&nbsp;generateDocumentOutline</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Generates nested bookmarks from H1–H6 headings. Defaults to NO.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic) BOOL generateDocumentOutline</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Generates nested bookmarks from H1–H6 headings. Defaults to NO.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/mediaType" title="mediaType"></a>
+	<h3 class="method-title"><code><a href="#//api/name/mediaType">&nbsp;&nbsp;mediaType</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Selects CSS media rules. Defaults to print; unknown values are ignored.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic) CPDFGHTMLMediaType mediaType</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Selects CSS media rules. Defaults to print; unknown values are ignored.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/setCharset:" title="setCharset:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/setCharset:">&ndash;&nbsp;setCharset:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Overrides the HTML <a href="#//api/name/charset">charset</a> label; a byte-order mark still takes precedence.
+Nil or empty restores detection. An invalid label returns NO and leaves the previous value.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)setCharset:(nullable NSString *)<em>charset</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Overrides the HTML <a href="#//api/name/charset">charset</a> label; a byte-order mark still takes precedence.
+Nil or empty restores detection. An invalid label returns NO and leaves the previous value.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/charset" title="charset"></a>
+	<h3 class="method-title"><code><a href="#//api/name/charset">&nbsp;&nbsp;charset</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>The charset label from the last successful setCharset call as passed (case preserved), or nil when
+detection is in effect (the default).</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>@property (nullable, nonatomic, readonly, copy) NSString *charset</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>The charset label from the last successful setCharset call as passed (case preserved), or nil when
+detection is in effect (the default).</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/fontProvider" title="fontProvider"></a>
+	<h3 class="method-title"><code><a href="#//api/name/fontProvider">&nbsp;&nbsp;fontProvider</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Additional reusable fonts, captured when a conversion is submitted. Legacy addFont methods
+append local fonts without modifying this provider. Its default family is Layout-only.
+Assigning nil detaches the provider; <a href="#//api/name/removeAllFonts">removeAllFonts</a> clears both sources on this configuration.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>@property (nullable, nonatomic, strong) CPDFGFontProvider *fontProvider</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Additional reusable fonts, captured when a conversion is submitted. Legacy addFont methods
+append local fonts without modifying this provider. Its default family is Layout-only.
+Assigning nil detaches the provider; <a href="#//api/name/removeAllFonts">removeAllFonts</a> clears both sources on this configuration.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addFontFromFile:" title="addFontFromFile:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addFontFromFile:">&ndash;&nbsp;addFontFromFile:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Loads a TTF, OTF or TTC font. Its bytes are captured now, not at conversion time.
+Returns NO if the path is invalid, the file cannot be read, or registration fails.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)addFontFromFile:(NSString *)<em>path</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Loads a TTF, OTF or TTC font. Its bytes are captured now, not at conversion time.
+Returns NO if the path is invalid, the file cannot be read, or registration fails.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/addFontFromData:" title="addFontFromData:"></a>
+	<h3 class="method-title"><code><a href="#//api/name/addFontFromData:">&ndash;&nbsp;addFontFromData:</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Registers TTF, OTF or TTC bytes with the native provider. Returns NO for empty data or
+if the provider rejects the input. Registration does not guarantee a renderable font.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (BOOL)addFontFromData:(NSData *)<em>data</em></code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Registers TTF, OTF or TTC bytes with the native provider. Returns NO for empty data or
+if the provider rejects the input. Registration does not guarantee a renderable font.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/fontCount" title="fontCount"></a>
+	<h3 class="method-title"><code><a href="#//api/name/fontCount">&nbsp;&nbsp;fontCount</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Number of fonts reported by the native provider (not the number of input files).</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>@property (nonatomic, readonly) NSUInteger fontCount</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Number of fonts reported by the native provider (not the number of input files).</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/removeAllFonts" title="removeAllFonts"></a>
+	<h3 class="method-title"><code><a href="#//api/name/removeAllFonts">&ndash;&nbsp;removeAllFonts</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Clears local registrations and detaches the shared provider without modifying it.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>- (void)removeAllFonts</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Clears local registrations and detaches the shared provider without modifying it.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div><div class="section-method">
+	<a name="//api/name/resourceLoader" title="resourceLoader"></a>
+	<h3 class="method-title"><code><a href="#//api/name/resourceLoader">&nbsp;&nbsp;resourceLoader</a></code>
+</h3>
+
+	<div class="method-info">
+		<div class="pointy-thing"></div>
+
+		<div class="method-info-container">
+			
+			
+			<div class="method-subsection brief-description">
+				<p>Replaces default resource access entirely for stylesheets, images and fonts. The loader is
+responsible for enforcing any file/network policy. Data URIs bypass it. Nil restores defaults.</p>
+			</div>
+			
+		    
+
+			<div class="method-subsection method-declaration"><code>@property (nullable, nonatomic, copy) CPDFGHTMLResourceLoader resourceLoader</code></div>
+
+		    
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection discussion-section">
+				<h4 class="method-subtitle">Discussion</h4>
+				<p>Replaces default resource access entirely for stylesheets, images and fonts. The loader is
+responsible for enforcing any file/network policy. Data URIs bypass it. Nil restores defaults.</p>
+			</div>
+			
+
+			
+
+			
+
+			
+			<div class="method-subsection declared-in-section">
+				<h4 class="method-subtitle">Declared In</h4>
+				<p><code class="declared-in-ref">CPDFGHTMLConverterProperties.h</code></p>
+			</div>
+			
+			
+		</div>
+	</div>
+</div>
+						</div>
+						
+					</div>
+					
+					
+
+                    
+                    
+          
+				</main>
+
+				<footer>
+					<div class="footer-copyright">
+						
+						<p class="copyright">Copyright &copy; 2026 PDF Technologies, Inc. All rights reserved. Updated: 2026-12-15</p>
+						
+						
+						<p class="generator">Generated by <a href="http://appledoc.gentlebytes.com">appledoc 2.2.1 (build 1334)</a>.</p>
+						
+					</div>
+				</footer>
+			</div>
+		</div>
+	</article>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>

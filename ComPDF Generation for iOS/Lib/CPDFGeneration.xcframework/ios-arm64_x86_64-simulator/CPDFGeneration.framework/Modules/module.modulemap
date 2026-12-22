@@ -1,0 +1,6 @@
+framework module CPDFGeneration {
+  umbrella header "CPDFGeneration.h"
+  export *
+
+  module * { export * }
+}
